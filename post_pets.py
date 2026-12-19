@@ -147,46 +147,4 @@ def main():
                 print(f"Skipping {name} ({pet_id}): missing cover photo.")
                 send_slack(
                     f":warning: *{name}* (ID: `{pet_id}`) was set to *{TARGET_STATUS}*, "
-                    f"but is missing a cover photo. Add a photo in Shelterluv to stage a Facebook draft!"
-                )
-                continue
-
-            try:
-                has_bio = stage_facebook_draft(pet)
-                state["posted_available"].append(pet_id)
-                updated = True
-                bio_note = (
-                    "Includes unreviewed foster bio."
-                    if has_bio
-                    else "No foster bio included yet."
-                )
-                send_slack(
-                    f":memo: *Facebook Draft Ready:* *{name}* (ID: `{pet_id}`) is now *{TARGET_STATUS}* "
-                    f"and has been staged in Meta Business Suite Drafts.\n"
-                    f"• Check photo (make sure it's not a shelter intake shot)\n"
-                    f"• {bio_note}\n"
-                    f"Review & publish in Meta Business Suite → Content → Drafts."
-                )
-            except Exception as e:
-                print(f"Failed to stage draft for {pet_id}: {e}")
-                send_slack(
-                    f":x: Failed to stage Facebook draft for *{name}* (ID: `{pet_id}`): `{e}`"
-                )
-
-        # 2. Newly Adopted pets (Healthy in Home) -> #all-longleaf-animal-rescue Slack
-        elif status == ADOPTED_STATUS and pet_id not in state["announced_adopted"]:
-            # TEMPORARILY COMMENTED OUT FOR SEEDING — remove the #s after your one-time run!
-            # send_slack(
-            #     f":tada: *ADOPTED!* *{name}* has officially found their forever home! :house_with_garden:",
-            #     webhook_url=SLACK_ADOPTION_WEBHOOK_URL,
-            # )
-            print(f"[Seeded adopted pet] {name} (ID: {pet_id})")
-            state["announced_adopted"].append(pet_id)
-            updated = True
-
-    if updated:
-        save_state(state)
-
-
-if __name__ == "__main__":
-    main()
+                    f"but is missing a cover photo. Add a photo in Shelterluv to stage
