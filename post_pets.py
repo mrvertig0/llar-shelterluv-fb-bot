@@ -6,6 +6,7 @@ SHELTERLUV_API_KEY = os.environ["SHELTERLUV_API_KEY"]
 FB_PAGE_ID = os.environ["FB_PAGE_ID"]
 FB_PAGE_TOKEN = os.environ["FB_PAGE_TOKEN"]
 SLACK_WEBHOOK_URL = os.environ.get("SLACK_WEBHOOK_URL", "")
+SLACK_ADOPTION_WEBHOOK_URL = os.environ.get("SLACK_ADOPTION_WEBHOOK_URL", "")
 
 TARGET_STATUS = "Available In-Foster"
 STATE_FILE = "state.json"
