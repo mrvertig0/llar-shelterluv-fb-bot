@@ -93,17 +93,31 @@ def stage_facebook_draft(pet):
 
     caption = "\n\n".join(caption_parts)
 
-    fb_url = f"https://graph.facebook.com/v27.0/{FB_PAGE_ID}/photos"
-    payload = {
+    # Step 1: Upload photo as an unpublished media asset to get its ID
+    photo_endpoint = f"https://graph.facebook.com/v27.0/{FB_PAGE_ID}/photos"
+    photo_payload = {
         "url": photo_url,
-        "caption": caption,
         "published": "false",
         "access_token": FB_PAGE_TOKEN,
     }
-    resp = requests.post(fb_url, data=payload, timeout=30)
-    resp.raise_for_status()
+    photo_resp = requests.post(photo_endpoint, data=photo_payload, timeout=30)
+    photo_resp.raise_for_status()
+    media_fbid = photo_resp.json()["id"]
+
+    # Step 2: Create the actual DRAFT post on /feed attaching that photo
+    feed_endpoint = f"https://graph.facebook.com/v27.0/{FB_PAGE_ID}/feed"
+    feed_payload = {
+        "message": caption,
+        "published": "false",
+        "unpublished_content_type": "DRAFT",
+        "attached_media": json.dumps([{"media_fbid": media_fbid}]),
+        "access_token": FB_PAGE_TOKEN,
+    }
+    feed_resp = requests.post(feed_endpoint, data=feed_payload, timeout=30)
+    feed_resp.raise_for_status()
+
     has_bio = bool(description)
-    print(f"Successfully staged draft for {name} (ID: {pet.get('ID')})")
+    print(f"Successfully staged draft for {name} (ID: {pet.get('ID')}, Post ID: {feed_resp.json().get('id')})")
     return has_bio
 
 
