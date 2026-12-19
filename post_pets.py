@@ -147,4 +147,5 @@ def main():
                 print(f"Skipping {name} ({pet_id}): missing cover photo.")
                 send_slack(
                     f":warning: *{name}* (ID: `{pet_id}`) was set to *{TARGET_STATUS}*, "
-                    f"but is missing a cover photo. Add a photo in Shelterluv to stage
+                    f"but is missing a cover photo. Add a photo in Shelterluv to stage a Facebook draft!"
+                )
