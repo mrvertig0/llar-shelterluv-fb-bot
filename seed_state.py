@@ -3,7 +3,7 @@ import os
 import requests
 
 SHELTERLUV_API_KEY = os.environ["SHELTERLUV_API_KEY"]
-TARGET_STATUS = "Available - In Foster Care"
+TARGET_STATUS = "Available In-Foster"
 headers = {"X-Api-Key": SHELTERLUV_API_KEY}
 
 # 1. Grab all currently publishable animals in the target status
