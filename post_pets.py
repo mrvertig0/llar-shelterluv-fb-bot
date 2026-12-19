@@ -65,7 +65,7 @@ def format_age(age_months):
     return year_str
 
 
-def post_to_facebook(pet):
+def stage_facebook_draft(pet):
     name = pet.get("Name", "Meet our newest foster!")
     breed = (pet.get("Breed") or "").strip()
     sex = (pet.get("Sex") or "").strip()
@@ -97,11 +97,14 @@ def post_to_facebook(pet):
     payload = {
         "url": photo_url,
         "caption": caption,
+        "published": "false",
         "access_token": FB_PAGE_TOKEN,
     }
     resp = requests.post(fb_url, data=payload, timeout=30)
     resp.raise_for_status()
-    print(f"Successfully posted {name} (ID: {pet.get('ID')})")
+    has_bio = bool(description)
+    print(f"Successfully staged draft for {name} (ID: {pet.get('ID')})")
+    return has_bio
 
 
 def main():
@@ -123,20 +126,29 @@ def main():
             print(f"Skipping {name} ({pet_id}): missing cover photo.")
             send_slack(
                 f":warning: *{name}* (ID: `{pet_id}`) was set to *{TARGET_STATUS}*, "
-                f"but is missing a cover photo. Add a photo in Shelterluv to trigger the Facebook post!"
+                f"but is missing a cover photo. Add a photo in Shelterluv to stage a Facebook draft!"
             )
             continue
 
         try:
-            post_to_facebook(pet)
+            has_bio = stage_facebook_draft(pet)
             state["posted_available"].append(pet_id)
             updated = True
+            bio_note = (
+                "Includes unreviewed foster bio."
+                if has_bio
+                else "No foster bio included yet."
+            )
             send_slack(
-                f":mega: *{name}* is now *{TARGET_STATUS}* and has been automatically posted to Facebook!"
+                f":memo: *Facebook Draft Ready:* *{name}* (ID: `{pet_id}`) is now *{TARGET_STATUS}* "
+                f"and has been staged in Meta Business Suite Drafts.\n"
+                f"• Check photo (make sure it's not a shelter intake shot)\n"
+                f"• {bio_note}\n"
+                f"Review & publish in Meta Business Suite → Content → Drafts."
             )
         except Exception as e:
-            print(f"Failed to post {pet_id}: {e}")
-            send_slack(f":x: Failed to post *{name}* (ID: `{pet_id}`) to Facebook: `{e}`")
+            print(f"Failed to stage draft for {pet_id}: {e}")
+            send_slack(f":x: Failed to stage Facebook draft for *{name}* (ID: `{pet_id}`): `{e}`")
 
     # 2. Check for recent adoptions
     for event in get_recent_adoptions():
