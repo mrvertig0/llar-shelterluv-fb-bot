@@ -5,7 +5,7 @@ import requests
 SHELTERLUV_API_KEY = os.environ["SHELTERLUV_API_KEY"]
 FB_PAGE_ID = os.environ["FB_PAGE_ID"]
 FB_PAGE_TOKEN = os.environ["FB_PAGE_TOKEN"]
-SLACK_WEBHOOK_URL = os.environ["SLACK_WEBHOOK_URL"]
+SLACK_WEBHOOK_URL = os.environ.get("SLACK_WEBHOOK_URL", "")
 
 TARGET_STATUS = "Available In-Foster"
 STATE_FILE = "state.json"
@@ -24,6 +24,9 @@ def save_state(state):
 
 
 def send_slack(text):
+    if not SLACK_WEBHOOK_URL:
+        print(f"[Slack skipped] {text}")
+        return
     resp = requests.post(SLACK_WEBHOOK_URL, json={"text": text}, timeout=15)
     resp.raise_for_status()
 
@@ -105,7 +108,7 @@ def main():
     state = load_state()
     updated = False
 
-    # 1. Check for newly Available - In Foster Care pets
+    # 1. Check for newly Available In-Foster pets
     for pet in get_publishable_pets():
         pet_id = str(pet.get("ID", ""))
         name = pet.get("Name", "Unknown")
