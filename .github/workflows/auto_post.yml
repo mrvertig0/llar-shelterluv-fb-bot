@@ -28,6 +28,7 @@ jobs:
           SHELTERLUV_API_KEY: ${{ secrets.SHELTERLUV_API_KEY }}
           FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
           FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
+          SLACK_WEBHOOK_URL: ${{ secrets.SLACK_WEBHOOK_URL }}
         run: python post_pets.py
 
       - name: Save updated posted_pets.json
