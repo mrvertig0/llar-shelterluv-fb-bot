@@ -29,6 +29,7 @@ jobs:
           FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
           FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
           SLACK_WEBHOOK_URL: ${{ secrets.SLACK_WEBHOOK_URL }}
+          SLACK_ADOPTION_WEBHOOK_URL: ${{ secrets.SLACK_ADOPTION_WEBHOOK_URL }}
         run: python post_pets.py
 
       - name: Save updated state.json
