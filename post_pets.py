@@ -86,7 +86,7 @@ def post_to_facebook(pet):
         caption_parts.append("\n".join(details))
     if description:
         caption_parts.append(description)
-    caption_parts.append("Learn more and apply at longleafanimalrescue.org")
+    caption_parts.append("Learn more and apply at https://www.longleafanimalrescue.org/adopt")
 
     caption = "\n\n".join(caption_parts)
 
