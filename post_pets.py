@@ -24,11 +24,12 @@ def save_state(state):
         json.dump(state, f, indent=2)
 
 
-def send_slack(text):
-    if not SLACK_WEBHOOK_URL:
+def send_slack(text, webhook_url=None):
+    url = webhook_url or SLACK_WEBHOOK_URL
+    if not url:
         print(f"[Slack skipped] {text}")
         return
-    resp = requests.post(SLACK_WEBHOOK_URL, json={"text": text}, timeout=15)
+    resp = requests.post(url, json={"text": text}, timeout=15)
     resp.raise_for_status()
 
 
@@ -116,76 +117,3 @@ def stage_facebook_draft(pet):
     }
     feed_resp = requests.post(feed_endpoint, data=feed_payload, timeout=30)
     feed_resp.raise_for_status()
-
-    has_bio = bool(description)
-    print(f"Successfully staged draft for {name} (ID: {pet.get('ID')}, Post ID: {feed_resp.json().get('id')})")
-    return has_bio
-
-
-def main():
-    state = load_state()
-    updated = False
-
-    # 1. Check for newly Available In-Foster pets
-    for pet in get_publishable_pets():
-        pet_id = str(pet.get("ID", ""))
-        name = pet.get("Name", "Unknown")
-        status = pet.get("Status", "")
-        photo = (pet.get("CoverPhoto") or "").strip()
-
-        if status != TARGET_STATUS or pet_id in state["posted_available"]:
-            continue
-
-        # Only require a cover photo; bio is optional
-        if not photo:
-            print(f"Skipping {name} ({pet_id}): missing cover photo.")
-            send_slack(
-                f":warning: *{name}* (ID: `{pet_id}`) was set to *{TARGET_STATUS}*, "
-                f"but is missing a cover photo. Add a photo in Shelterluv to stage a Facebook draft!"
-            )
-            continue
-
-        try:
-            has_bio = stage_facebook_draft(pet)
-            state["posted_available"].append(pet_id)
-            updated = True
-            bio_note = (
-                "Includes unreviewed foster bio."
-                if has_bio
-                else "No foster bio included yet."
-            )
-            send_slack(
-                f":memo: *Facebook Draft Ready:* *{name}* (ID: `{pet_id}`) is now *{TARGET_STATUS}* "
-                f"and has been staged in Meta Business Suite Drafts.\n"
-                f"• Check photo (make sure it's not a shelter intake shot)\n"
-                f"• {bio_note}\n"
-                f"Review & publish in Meta Business Suite → Content → Drafts."
-            )
-        except Exception as e:
-            print(f"Failed to stage draft for {pet_id}: {e}")
-            send_slack(f":x: Failed to stage Facebook draft for *{name}* (ID: `{pet_id}`): `{e}`")
-
-    # 2. Check for recent adoptions
-    for event in get_recent_adoptions():
-        event_id = str(event.get("ID", ""))
-        if not event_id or event_id in state["announced_adopted"]:
-            continue
-
-        records = event.get("AssociatedRecords", [])
-        animal_names = [
-            r.get("Name") for r in records if r.get("Type") == "Animal" and r.get("Name")
-        ]
-        pet_label = ", ".join(animal_names) if animal_names else f"Pet (Event #{event_id})"
-
-        send_slack(
-            f":tada: *ADOPTED!* *{pet_label}* has officially found their forever home! :house_with_garden:"
-        )
-        state["announced_adopted"].append(event_id)
-        updated = True
-
-    if updated:
-        save_state(state)
-
-
-if __name__ == "__main__":
-    main()
