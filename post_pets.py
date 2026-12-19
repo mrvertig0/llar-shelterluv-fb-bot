@@ -117,3 +117,12 @@ def stage_facebook_draft(pet):
     }
     feed_resp = requests.post(feed_endpoint, data=feed_payload, timeout=30)
     feed_resp.raise_for_status()
+
+    has_bio = bool(description)
+    print(
+        f"Successfully staged draft for {name} (ID: {pet.get('ID')}, Post ID: {feed_resp.json().get('id')})"
+    )
+    return has_bio
+
+
+def main():
