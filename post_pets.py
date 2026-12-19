@@ -1,3 +1,4 @@
+import datetime
 import json
 import os
 import requests
@@ -7,6 +8,8 @@ FB_PAGE_ID = os.environ["FB_PAGE_ID"]
 FB_PAGE_TOKEN = os.environ["FB_PAGE_TOKEN"]
 SLACK_WEBHOOK_URL = os.environ.get("SLACK_WEBHOOK_URL", "")
 SLACK_ADOPTION_WEBHOOK_URL = os.environ.get("SLACK_ADOPTION_WEBHOOK_URL", "")
+BSKY_HANDLE = os.environ.get("BSKY_HANDLE", "")
+BSKY_APP_PASSWORD = os.environ.get("BSKY_APP_PASSWORD", "")
 
 TARGET_STATUS = "Available In-Foster"
 ADOPTED_STATUS = "Healthy in Home"
@@ -32,6 +35,62 @@ def send_slack(text, webhook_url=None):
         return
     resp = requests.post(url, json={"text": text}, timeout=15)
     resp.raise_for_status()
+
+
+def post_to_bluesky(text, image_url=None, alt_text="Pet from Longleaf Animal Rescue"):
+    if not BSKY_HANDLE or not BSKY_APP_PASSWORD:
+        print("[Bluesky skipped] Missing credentials.")
+        return
+
+    # 1. Authenticate
+    auth = requests.post(
+        "https://bsky.social/xrpc/com.atproto.server.createSession",
+        json={"identifier": BSKY_HANDLE, "password": BSKY_APP_PASSWORD},
+        timeout=15,
+    )
+    auth.raise_for_status()
+    session = auth.json()
+    token = session["accessJwt"]
+    did = session["did"]
+    headers = {"Authorization": f"Bearer {token}"}
+
+    # 2. Optional image upload
+    embed = None
+    if image_url:
+        img_resp = requests.get(image_url, timeout=20)
+        img_resp.raise_for_status()
+        content_type = img_resp.headers.get("Content-Type", "image/jpeg")
+        blob_resp = requests.post(
+            "https://bsky.social/xrpc/com.atproto.repo.uploadBlob",
+            headers={**headers, "Content-Type": content_type},
+            data=img_resp.content,
+            timeout=30,
+        )
+        blob_resp.raise_for_status()
+        blob = blob_resp.json()["blob"]
+        embed = {
+            "$type": "app.bsky.embed.images",
+            "images": [{"image": blob, "alt": alt_text}],
+        }
+
+    # 3. Publish post (capped at 300 chars)
+    now_iso = datetime.datetime.now(datetime.timezone.utc).isoformat().replace("+00:00", "Z")
+    record = {
+        "$type": "app.bsky.feed.post",
+        "text": text[:300],
+        "createdAt": now_iso,
+    }
+    if embed:
+        record["embed"] = embed
+
+    post_resp = requests.post(
+        "https://bsky.social/xrpc/com.atproto.repo.createRecord",
+        headers=headers,
+        json={"repo": did, "collection": "app.bsky.feed.post", "record": record},
+        timeout=20,
+    )
+    post_resp.raise_for_status()
+    print(f"[Bluesky posted] {text[:60]}...")
 
 
 def get_all_animals():
@@ -71,14 +130,11 @@ def format_age(age_months):
     return year_str
 
 
-def stage_facebook_draft(pet):
-    name = pet.get("Name", "Meet our newest foster!")
+def build_pet_details(pet):
     breed = (pet.get("Breed") or "").strip()
     sex = (pet.get("Sex") or "").strip()
     age_str = format_age(pet.get("Age"))
     weight = (pet.get("CurrentWeightPounds") or "").strip()
-    description = (pet.get("Description") or "").strip()
-    photo_url = (pet.get("CoverPhoto") or "").strip()
 
     details = []
     if breed:
@@ -89,6 +145,24 @@ def stage_facebook_draft(pet):
         details.append(f"Sex: {sex}")
     if weight:
         details.append(f"Weight: {weight} lbs")
+    return details
+
+
+def build_bluesky_available_text(pet):
+    name = pet.get("Name", "Meet our newest foster!")
+    details = build_pet_details(pet)
+    lines = [f"Available for adoption: {name}!"]
+    if details:
+        lines.append(" | ".join(details))
+    lines.append("Apply: https://www.longleafanimalrescue.org/adopt")
+    return "\n\n".join(lines)[:300]
+
+
+def stage_facebook_draft(pet):
+    name = pet.get("Name", "Meet our newest foster!")
+    details = build_pet_details(pet)
+    description = (pet.get("Description") or "").strip()
+    photo_url = (pet.get("CoverPhoto") or "").strip()
 
     caption_parts = [f"Now Available for Adoption: {name}!"]
     if details:
@@ -123,9 +197,7 @@ def stage_facebook_draft(pet):
     feed_resp.raise_for_status()
 
     has_bio = bool(description)
-    print(
-        f"Successfully staged draft for {name} (ID: {pet.get('ID')}, Post ID: {feed_resp.json().get('id')})"
-    )
+    print(f"Successfully staged draft for {name} (ID: {pet.get('ID')}, Post ID: {feed_resp.json().get('id')})")
     return has_bio
 
 
@@ -141,11 +213,65 @@ def main():
         status = pet.get("Status", "")
         photo = (pet.get("CoverPhoto") or "").strip()
 
-        # 1. Newly Available In-Foster pets -> Meta Draft + #social-media Slack
+        # 1. Newly Available In-Foster pets -> Meta Draft + Bluesky (no bio) + Slack
         if status == TARGET_STATUS and pet_id not in state["posted_available"]:
             if not photo:
                 print(f"Skipping {name} ({pet_id}): missing cover photo.")
                 send_slack(
-                    f":warning: *{name}* (ID: `{pet_id}`) was set to *{TARGET_STATUS}*, "
-                    f"but is missing a cover photo. Add a photo in Shelterluv to stage a Facebook draft!"
+                    f":warning: *{name}* (ID: `{pet_id}`) was set to *{TARGET_STATUS}*, but is missing a cover photo. Add a photo in Shelterluv to stage a Facebook draft!"
                 )
+                continue
+
+            try:
+                has_bio = stage_facebook_draft(pet)
+                state["posted_available"].append(pet_id)
+                updated = True
+
+                # Auto-post concise no-bio version to Bluesky
+                try:
+                    bsky_text = build_bluesky_available_text(pet)
+                    post_to_bluesky(bsky_text, image_url=photo, alt_text=f"{name}, adoptable pet from Longleaf Animal Rescue")
+                except Exception as be:
+                    print(f"Bluesky post failed for {name} ({pet_id}): {be}")
+
+                bio_note = (
+                    "Includes unreviewed foster bio."
+                    if has_bio
+                    else "No foster bio included yet."
+                )
+                send_slack(
+                    f":memo: *Facebook Draft Ready:* *{name}* (ID: `{pet_id}`) is now *{TARGET_STATUS}* "
+                    f"and has been staged in Meta Business Suite Drafts.\n"
+                    f"• Check photo (make sure it's not a shelter intake shot)\n"
+                    f"• {bio_note}\n"
+                    f"Review & publish in Meta Business Suite → Content → Drafts."
+                )
+            except Exception as e:
+                print(f"Failed to stage draft for {pet_id}: {e}")
+                send_slack(f":x: Failed to stage Facebook draft for *{name}* (ID: `{pet_id}`): `{e}`")
+
+        # 2. Newly Adopted pets (Healthy in Home) -> #all-longleaf-animal-rescue Slack + Bluesky
+        elif status == ADOPTED_STATUS and pet_id not in state["announced_adopted"]:
+            send_slack(
+                f":tada: *ADOPTED!* *{name}* has officially found their forever home! :house_with_garden:",
+                webhook_url=SLACK_ADOPTION_WEBHOOK_URL,
+            )
+            try:
+                post_to_bluesky(
+                    f"ADOPTED! {name} from Longleaf Animal Rescue has officially found their forever home!",
+                    image_url=photo or None,
+                    alt_text=f"{name}, recently adopted from Longleaf Animal Rescue",
+                )
+            except Exception as be:
+                print(f"Bluesky adoption post failed for {name} ({pet_id}): {be}")
+
+            print(f"[Announced adoption] {name} (ID: {pet_id})")
+            state["announced_adopted"].append(pet_id)
+            updated = True
+
+    if updated:
+        save_state(state)
+
+
+if __name__ == "__main__":
+    main()
