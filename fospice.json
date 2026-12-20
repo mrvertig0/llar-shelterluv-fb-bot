@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T11:20:46.380906Z",
+  "updated_at": "2026-12-20T11:30:41.095717Z",
   "count": 8,
   "pets": [
     {
@@ -12,15 +12,6 @@
       "weight_lbs": "",
       "status": "Hospice Foster (Fospice)",
       "photo": "https://new-s3.shelterluv.com/profile-pictures/c3195f7671d6b864219173c1505311a9/bc798d5f1412ae85cb52100d2c068715.jpg",
-      "photos": [
-        "https://new-s3.shelterluv.com/profile-pictures/c3195f7671d6b864219173c1505311a9/bc798d5f1412ae85cb52100d2c068715.jpg",
-        "https://new-s3.shelterluv.com/profile-pictures/1a9b2d8c81abe40697554c01f69ba51c/0ac9de08631cfd6bf23c180506bec308.jpg",
-        "https://new-s3.shelterluv.com/profile-pictures/bd9e862ab1e8472e6b4952f8aaae4b19/ebb1457c22a126e861b0df8f986230ce.jpg",
-        "https://new-s3.shelterluv.com/profile-pictures/40e1597052b7684f87df3ffd5118cfed/888a76bc9436ff47487b02021a8182f1.jpg",
-        "https://new-s3.shelterluv.com/profile-pictures/3d6abd355e19eb35b343873218c61f8b/6c0aaf3a52adbd09ee08575de16e8ff6.jpg",
-        "https://new-s3.shelterluv.com/profile-pictures/ae8d512f14c0c758155962ba07811e2e/34139d75153eccfc923b21baf4622986.jpg",
-        "https://new-s3.shelterluv.com/profile-pictures/00b2589d101795cacc191334b1d9f9ea/6a91868396b372ee7a27909eae4a1fa7.jpg"
-      ],
       "bio": "",
       "cta_url": "https://new.shelterluv.com/campaigns/PINE/hospice-and-sanctuary-fund"
     },
@@ -34,13 +25,6 @@
       "weight_lbs": "",
       "status": "Hospice Foster (Fospice)",
       "photo": "https://new-s3.shelterluv.com/profile-pictures/abd7c82701d50b26a875ae0b7c9f1d38/8726ff158f81e24e96b9d1ccba731300.jpg",
-      "photos": [
-        "https://new-s3.shelterluv.com/profile-pictures/abd7c82701d50b26a875ae0b7c9f1d38/8726ff158f81e24e96b9d1ccba731300.jpg",
-        "https://new-s3.shelterluv.com/profile-pictures/2a7fe6cdcf7a480e18d86f505e21b926/9ec445b13ddf72beb3d80c4e69175a96.jpg",
-        "https://new-s3.shelterluv.com/profile-pictures/ce8538f5ad3ef0a232d4ca647bbbc577/4c9392c96734ac57c9c3cbf72f64c9f7.jpg",
-        "https://new-s3.shelterluv.com/profile-pictures/cc12d6c01c9fb766a1e80c7bf058a31d/2ca38bcd0310bcbe7d77e3cd2dc8a445.jpg",
-        "https://new-s3.shelterluv.com/profile-pictures/3c8c11fa9123c63779c6929872cee33f/db08ed3c61ca5a8f6c7b32ec2fd29d2f.jpg"
-      ],
       "bio": "",
       "cta_url": "https://new.shelterluv.com/campaigns/PINE/hospice-and-sanctuary-fund"
     },
@@ -54,11 +38,6 @@
       "weight_lbs": "",
       "status": "Hospice Foster (Fospice)",
       "photo": "https://new-s3.shelterluv.com/profile-pictures/0cf716e4452b8acc5435cbf38a46a91e/0e976b7335aeb15bcc7b70c85e214aca.jpg",
-      "photos": [
-        "https://new-s3.shelterluv.com/profile-pictures/0cf716e4452b8acc5435cbf38a46a91e/0e976b7335aeb15bcc7b70c85e214aca.jpg",
-        "https://new-s3.shelterluv.com/profile-pictures/26a70f0eca09d10324051dc9c6fedba7/39118a60adf2a73c8368ccfbfa340de4.jpg",
-        "https://new-s3.shelterluv.com/profile-pictures/21600c4518f78c0b23b5a6ec13a0b31f/8d24fec2208f287e71dcc2e7bb27b70d.jpg"
-      ],
       "bio": "",
       "cta_url": "https://new.shelterluv.com/campaigns/PINE/hospice-and-sanctuary-fund"
     },
@@ -72,11 +51,6 @@
       "weight_lbs": "",
       "status": "Hospice Foster (Fospice)",
       "photo": "https://new-s3.shelterluv.com/profile-pictures/d4e7eb90c9fba8187bdfc8273101abc9/0166ad612a9ca66a054b5c1d61629286.jpg",
-      "photos": [
-        "https://new-s3.shelterluv.com/profile-pictures/d4e7eb90c9fba8187bdfc8273101abc9/0166ad612a9ca66a054b5c1d61629286.jpg",
-        "https://new-s3.shelterluv.com/profile-pictures/9225ab8340667a2e2d37c57d2e2c76ed/d69da14d28c12ff7b28d34002e97e139.jpg",
-        "https://new-s3.shelterluv.com/profile-pictures/a065c699267fc7e734e9b20c1707a710/b1a29951345f20082841f8bb69367e6b.jpg"
-      ],
       "bio": "",
       "cta_url": "https://new.shelterluv.com/campaigns/PINE/hospice-and-sanctuary-fund"
     },
@@ -90,10 +64,6 @@
       "weight_lbs": "",
       "status": "Hospice Foster (Fospice)",
       "photo": "https://new-s3.shelterluv.com/profile-pictures/a8fb854a9f762c45b694046fa79cb144/24a9ea0df17b2c60cf4c8a8eb02d99c5.jpg",
-      "photos": [
-        "https://new-s3.shelterluv.com/profile-pictures/a8fb854a9f762c45b694046fa79cb144/24a9ea0df17b2c60cf4c8a8eb02d99c5.jpg",
-        "https://new-s3.shelterluv.com/profile-pictures/d264ccc6e4f0d14194c043f351f84305/a57174155c6a12049b26aa39643cb543.jpg"
-      ],
       "bio": "",
       "cta_url": "https://new.shelterluv.com/campaigns/PINE/hospice-and-sanctuary-fund"
     },
@@ -107,9 +77,6 @@
       "weight_lbs": "",
       "status": "Hospice Foster (Fospice)",
       "photo": "https://new-s3.shelterluv.com/profile-pictures/346681e1c0f91f4ddb5006b926ea64bd/905560cce4f701cbfc87c299b7d3cd42.jpg",
-      "photos": [
-        "https://new-s3.shelterluv.com/profile-pictures/346681e1c0f91f4ddb5006b926ea64bd/905560cce4f701cbfc87c299b7d3cd42.jpg"
-      ],
       "bio": "",
       "cta_url": "https://new.shelterluv.com/campaigns/PINE/hospice-and-sanctuary-fund"
     },
@@ -123,9 +90,6 @@
       "weight_lbs": "",
       "status": "Hospice Foster (Fospice)",
       "photo": "https://new-s3.shelterluv.com/profile-pictures/c88234c0e0b12807fc457a28b764917c/55a5bd62aacff82769c168d2cac277ba.jpeg",
-      "photos": [
-        "https://new-s3.shelterluv.com/profile-pictures/c88234c0e0b12807fc457a28b764917c/55a5bd62aacff82769c168d2cac277ba.jpeg"
-      ],
       "bio": "",
       "cta_url": "https://new.shelterluv.com/campaigns/PINE/hospice-and-sanctuary-fund"
     },
@@ -139,12 +103,6 @@
       "weight_lbs": "5",
       "status": "Hospice Foster (Fospice)",
       "photo": "https://new-s3.shelterluv.com/profile-pictures/2e74d88e9bbb0005c85d5c36b2ced9b2/0e13ff99cf39282ac4df50ba02973267.jpeg",
-      "photos": [
-        "https://new-s3.shelterluv.com/profile-pictures/2e74d88e9bbb0005c85d5c36b2ced9b2/0e13ff99cf39282ac4df50ba02973267.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/d82c69371ee9dcfadd5ded8fa2c4f4cf/1e20ee00303035c7155e98e298cf96e2.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/30d976bfbe4474ba7e182a928860a9a0/624982fa91a8d078d84e692df157f05d.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/2e1bd187236bc6ff210249d669b6b5ca/8f3b91255ff0aaa69fc39c052d144012.jpeg"
-      ],
       "bio": "Meet sweet 18 year old Manny! Don’t let the number fool you, Manny gets around just fine! He is potty, trained, loves to be in your lap, enjoys the company of other dogs, and is a wonderful houseguest. He would love a retirement home where he can live without his final years. He has no major health concerns other than a heart murmur that he takes medication for. Are you his forever?",
       "cta_url": "https://new.shelterluv.com/campaigns/PINE/hospice-and-sanctuary-fund"
     }
