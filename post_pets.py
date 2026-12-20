@@ -1,6 +1,7 @@
 import datetime
 import json
 import os
+import re
 import requests
 
 SHELTERLUV_API_KEY = os.environ["SHELTERLUV_API_KEY"]
@@ -71,6 +72,22 @@ def send_slack(text, webhook_url=None):
     resp.raise_for_status()
 
 
+def extract_url_facets(text):
+    facets = []
+    # Matches http/https URLs in the post text using UTF-8 byte offsets
+    for match in re.finditer(r"https?://[^\s]+", text):
+        url = match.group(0).rstrip(".,!?;:")
+        start = len(text[: match.start()].encode("utf-8"))
+        end = start + len(url.encode("utf-8"))
+        facets.append(
+            {
+                "index": {"byteStart": start, "byteEnd": end},
+                "features": [{"$type": "app.bsky.richtext.facet#link", "uri": url}],
+            }
+        )
+    return facets
+
+
 def post_to_bluesky(text, image_url=None, alt_text="Pet from Longleaf Animal Rescue"):
     if not BSKY_HANDLE or not BSKY_APP_PASSWORD:
         print("[Bluesky skipped] Missing credentials.")
@@ -106,11 +123,15 @@ def post_to_bluesky(text, image_url=None, alt_text="Pet from Longleaf Animal Res
         }
 
     now_iso = datetime.datetime.now(datetime.timezone.utc).isoformat().replace("+00:00", "Z")
+    post_text = text[:300]
     record = {
         "$type": "app.bsky.feed.post",
-        "text": text[:300],
+        "text": post_text,
         "createdAt": now_iso,
     }
+    facets = extract_url_facets(post_text)
+    if facets:
+        record["facets"] = facets
     if embed:
         record["embed"] = embed
 
@@ -121,7 +142,7 @@ def post_to_bluesky(text, image_url=None, alt_text="Pet from Longleaf Animal Res
         timeout=20,
     )
     post_resp.raise_for_status()
-    print(f"[Bluesky posted] {text[:60]}...")
+    print(f"[Bluesky posted] {post_text[:60]}...")
 
 
 def get_all_animals():
@@ -182,12 +203,17 @@ def build_pet_details(pet):
 def build_bluesky_available_text(pet):
     name = pet.get("Name", "Meet our newest foster!")
     share_url = get_pet_share_url(pet.get("ID"))
-    details = build_pet_details(pet)
-    lines = [f"Available for adoption: {name}!"]
-    if details:
-        lines.append(" | ".join(details))
-    lines.append(f"Apply: {share_url}")
-    return "\n\n".join(lines)[:300]
+    header = f"Available for adoption: {name}!"
+    footer = f"Apply: {share_url}"
+    details = " | ".join(build_pet_details(pet))
+
+    # Reserve room for header, footer, and blank lines so the link is never cut off
+    max_details_len = 300 - len(header) - len(footer) - 4
+    if details and max_details_len > 10:
+        if len(details) > max_details_len:
+            details = details[: max_details_len - 3].rstrip() + "..."
+        return f"{header}\n\n{details}\n\n{footer}"
+    return f"{header}\n\n{footer}"[:300]
 
 
 def stage_facebook_draft(pet):
@@ -323,7 +349,7 @@ def main():
 
             try:
                 post_to_bluesky(
-                    f"ADOPTED! {name} from Longleaf Animal Rescue has officially found their forever home!",
+                    f"ADOPTED! {name} from Longleaf Animal Rescue has officially found their forever home!\n\nSee more adoptable pets: {ADOPT_BASE_URL}",
                     image_url=photo or None,
                     alt_text=f"{name}, recently adopted from Longleaf Animal Rescue",
                 )
