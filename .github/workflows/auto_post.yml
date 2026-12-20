@@ -4,6 +4,12 @@ on:
   schedule:
     - cron: "0 * * * *" # Runs at the top of every hour (UTC)
   workflow_dispatch:    # Lets you trigger a test run manually
+    inputs:
+      skip_slack:
+        description: "Mute Slack notifications for this test run"
+        required: false
+        type: boolean
+        default: true
 
 permissions:
   contents: write
@@ -32,6 +38,7 @@ jobs:
           SLACK_ADOPTION_WEBHOOK_URL: ${{ secrets.SLACK_ADOPTION_WEBHOOK_URL }}
           BSKY_HANDLE: ${{ secrets.BSKY_HANDLE }}
           BSKY_APP_PASSWORD: ${{ secrets.BSKY_APP_PASSWORD }}
+          SKIP_SLACK: ${{ inputs.skip_slack || 'false' }}
         run: python post_pets.py
 
       - name: Commit and push updated state & feed
