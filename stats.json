@@ -1,8 +1,9 @@
 {
-  "updated_at": "2026-12-20T12:10:01.614563Z",
-  "dogs_available": 27,
-  "cats_available": 18,
+  "updated_at": "2026-12-20T16:34:52.632348Z",
+  "total_in_care": 68,
+  "dogs_available": 0,
+  "cats_available": 0,
+  "medical_count": 16,
   "fospice_count": 8,
-  "total_in_care": 53,
   "adopted_2027": 0
 }
