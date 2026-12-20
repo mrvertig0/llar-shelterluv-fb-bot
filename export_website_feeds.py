@@ -10,6 +10,18 @@ SPONSOR_URL = "https://new.shelterluv.com/campaigns/PINE/hospice-and-sanctuary-f
 
 
 def serialize_pet(pet, is_fospice=False):
+    cover = (pet.get("CoverPhoto") or "").strip()
+    raw_photos = pet.get("Photos") or []
+
+    # Build a clean, deduplicated list with the CoverPhoto first
+    photos = []
+    if cover:
+        photos.append(cover)
+    for url in raw_photos:
+        clean_url = (url or "").strip()
+        if clean_url and clean_url not in photos:
+            photos.append(clean_url)
+
     return {
         "id": str(pet.get("ID", "")),
         "name": (pet.get("Name") or "Unknown").strip(),
@@ -19,7 +31,8 @@ def serialize_pet(pet, is_fospice=False):
         "sex": (pet.get("Sex") or "").strip(),
         "weight_lbs": str(pet.get("CurrentWeightPounds") or "").strip(),
         "status": (pet.get("Status") or "").strip(),
-        "photo": (pet.get("CoverPhoto") or "").strip(),
+        "photo": cover,
+        "photos": photos,
         "bio": (pet.get("Description") or "").strip(),
         "cta_url": SPONSOR_URL if is_fospice else ADOPT_URL,
     }
