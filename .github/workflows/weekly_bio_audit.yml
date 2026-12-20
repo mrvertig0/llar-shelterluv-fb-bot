@@ -1,0 +1,29 @@
+name: Weekly Foster Bio Audit
+
+on:
+  schedule:
+    - cron: "0 14 * * 1" # Mondays at 9:00 AM ET (14:00 UTC)
+  workflow_dispatch:     # Lets you run it manually anytime
+
+jobs:
+  audit-bios:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install dependencies
+        run: pip install requests
+
+      - name: Run missing bio check
+        env:
+          SHELTERLUV_API_KEY: ${{ secrets.SHELTERLUV_API_KEY }}
+          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+          FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
+          SLACK_WEBHOOK_URL: ${{ secrets.SLACK_WEBHOOK_URL }}
+        run: python audit_missing_bios.py
