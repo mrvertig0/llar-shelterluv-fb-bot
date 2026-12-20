@@ -34,15 +34,15 @@ jobs:
           BSKY_APP_PASSWORD: ${{ secrets.BSKY_APP_PASSWORD }}
         run: python post_pets.py
 
-      - name: Save updated state.json
+      - name: Commit and push updated state & feed
         run: |
-          if [ -n "$(git status --porcelain state.json)" ]; then
-            git config user.name "github-actions[bot]"
-            git config user.email "github-actions[bot]@users.noreply.github.com"
-            git add state.json
-            git commit -m "Update state.json"
+          git config user.name "mrvertig0"
+          git config user.email "hineszac@gmail.com"
+          git add state.json blog_posts.json
+          if [ -n "$(git status --porcelain state.json blog_posts.json)" ]; then
+            git commit -m "Update state.json and blog_posts.json"
             git pull --rebase origin main
             git push
           else
-            echo "No changes to state.json detected."
+            echo "No changes to state.json or blog_posts.json"
           fi
