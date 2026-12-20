@@ -14,9 +14,9 @@ SPONSOR_URL = "https://new.shelterluv.com/campaigns/PINE/hospice-and-sanctuary-f
 
 def get_adopt_url(species):
     s = (species or "").strip().lower()
-    if s == "dog":
+    if "dog" in s or "canine" in s or "pup" in s:
         return DOG_ADOPT_URL
-    if s == "cat":
+    if "cat" in s or "feline" in s or "kit" in s:
         return CAT_ADOPT_URL
     return FALLBACK_ADOPT_URL
 
