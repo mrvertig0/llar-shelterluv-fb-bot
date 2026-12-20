@@ -1,0 +1,110 @@
+{
+  "updated_at": "2026-12-20T11:05:25.733867Z",
+  "count": 8,
+  "pets": [
+    {
+      "id": "87",
+      "name": "Banjo",
+      "species": "Dog",
+      "breed": "Terrier, Cairn",
+      "age": "5 years, 7 months",
+      "sex": "Male",
+      "weight_lbs": "",
+      "status": "Hospice Foster (Fospice)",
+      "photo": "https://new-s3.shelterluv.com/profile-pictures/c3195f7671d6b864219173c1505311a9/bc798d5f1412ae85cb52100d2c068715.jpg",
+      "bio": "",
+      "cta_url": "https://new.shelterluv.com/campaigns/PINE/hospice-and-sanctuary-fund"
+    },
+    {
+      "id": "135",
+      "name": "Toro",
+      "species": "Dog",
+      "breed": "Bulldog, French",
+      "age": "5 years, 6 months",
+      "sex": "Male",
+      "weight_lbs": "",
+      "status": "Hospice Foster (Fospice)",
+      "photo": "https://new-s3.shelterluv.com/profile-pictures/abd7c82701d50b26a875ae0b7c9f1d38/8726ff158f81e24e96b9d1ccba731300.jpg",
+      "bio": "",
+      "cta_url": "https://new.shelterluv.com/campaigns/PINE/hospice-and-sanctuary-fund"
+    },
+    {
+      "id": "184",
+      "name": "Cowboy",
+      "species": "Dog",
+      "breed": "Chihuahua",
+      "age": "12 years, 4 months",
+      "sex": "Male",
+      "weight_lbs": "",
+      "status": "Hospice Foster (Fospice)",
+      "photo": "https://new-s3.shelterluv.com/profile-pictures/0cf716e4452b8acc5435cbf38a46a91e/0e976b7335aeb15bcc7b70c85e214aca.jpg",
+      "bio": "",
+      "cta_url": "https://new.shelterluv.com/campaigns/PINE/hospice-and-sanctuary-fund"
+    },
+    {
+      "id": "189",
+      "name": "Junie",
+      "species": "Dog",
+      "breed": "Poodle, Miniature",
+      "age": "13 years, 6 months",
+      "sex": "Female",
+      "weight_lbs": "",
+      "status": "Hospice Foster (Fospice)",
+      "photo": "https://new-s3.shelterluv.com/profile-pictures/d4e7eb90c9fba8187bdfc8273101abc9/0166ad612a9ca66a054b5c1d61629286.jpg",
+      "bio": "",
+      "cta_url": "https://new.shelterluv.com/campaigns/PINE/hospice-and-sanctuary-fund"
+    },
+    {
+      "id": "191",
+      "name": "Isabelle",
+      "species": "Dog",
+      "breed": "Beagle",
+      "age": "10 years, 4 months",
+      "sex": "Female",
+      "weight_lbs": "",
+      "status": "Hospice Foster (Fospice)",
+      "photo": "https://new-s3.shelterluv.com/profile-pictures/a8fb854a9f762c45b694046fa79cb144/24a9ea0df17b2c60cf4c8a8eb02d99c5.jpg",
+      "bio": "",
+      "cta_url": "https://new.shelterluv.com/campaigns/PINE/hospice-and-sanctuary-fund"
+    },
+    {
+      "id": "205",
+      "name": "Madelyn",
+      "species": "Dog",
+      "breed": "Terrier, Yorkshire, Yorkie",
+      "age": "12 years, 6 months",
+      "sex": "Female",
+      "weight_lbs": "",
+      "status": "Hospice Foster (Fospice)",
+      "photo": "https://new-s3.shelterluv.com/profile-pictures/346681e1c0f91f4ddb5006b926ea64bd/905560cce4f701cbfc87c299b7d3cd42.jpg",
+      "bio": "",
+      "cta_url": "https://new.shelterluv.com/campaigns/PINE/hospice-and-sanctuary-fund"
+    },
+    {
+      "id": "227",
+      "name": "Louise",
+      "species": "Dog",
+      "breed": "Terrier, Yorkshire, Yorkie",
+      "age": "8 years, 3 months",
+      "sex": "Female",
+      "weight_lbs": "",
+      "status": "Hospice Foster (Fospice)",
+      "photo": "https://new-s3.shelterluv.com/profile-pictures/c88234c0e0b12807fc457a28b764917c/55a5bd62aacff82769c168d2cac277ba.jpeg",
+      "bio": "",
+      "cta_url": "https://new.shelterluv.com/campaigns/PINE/hospice-and-sanctuary-fund"
+    },
+    {
+      "id": "281",
+      "name": "Manny",
+      "species": "Dog",
+      "breed": "Chihuahua",
+      "age": "18 years",
+      "sex": "Male",
+      "weight_lbs": "5",
+      "status": "Hospice Foster (Fospice)",
+      "photo": "https://new-s3.shelterluv.com/profile-pictures/2e74d88e9bbb0005c85d5c36b2ced9b2/0e13ff99cf39282ac4df50ba02973267.jpeg",
+      "bio": "Meet sweet 18 year old Manny! Don’t let the number fool you, Manny gets around just fine! He is potty, trained, loves to be in your lap, enjoys the company of other dogs, and is a wonderful houseguest. He would love a retirement home where he can live without his final years. He has no major health concerns other than a heart murmur that he takes medication for. Are you his forever?",
+      "cta_url": "https://new.shelterluv.com/campaigns/PINE/hospice-and-sanctuary-fund"
+    }
+  ]
+}
