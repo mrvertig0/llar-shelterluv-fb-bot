@@ -1,4 +1,29 @@
-- name: Generate website JSON feeds
+name: Update Hospice & Adoptables Website Feeds
+
+on:
+  schedule:
+    - cron: "0 * * * *" # Runs every hour on the hour
+  workflow_dispatch:    # Lets you trigger a manual refresh anytime
+
+permissions:
+  contents: write       # Required so GitHub Actions can commit updated JSON files
+
+jobs:
+  update-feeds:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install dependencies
+        run: pip install requests
+
+      - name: Generate website JSON feeds
         env:
           SHELTERLUV_API_KEY: ${{ secrets.SHELTERLUV_API_KEY }}
           FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
@@ -7,8 +32,8 @@
 
       - name: Commit updated JSON feeds
         run: |
-          git config user.name "mrvergig0"
-          git config user.email "hineszac@gmail.com"
-          git add adoptables.json fospice.json
-          git diff --staged --quiet || git commit -m "chore: update adoptables and fospice JSON feeds"
+          git config user.name "LLAR Bot"
+          git config user.email "bot@longleafanimalrescue.org"
+          git add fospice.json adoptables.json
+          git diff --staged --quiet || git commit -m "chore: update fospice and adoptables JSON feeds"
           git push
