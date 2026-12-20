@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T16:48:08.745931Z",
+  "updated_at": "2026-12-20T20:33:44.478394Z",
   "count": 44,
   "pets": [
     {
@@ -629,6 +629,28 @@
       "cta_url": "https://new.shelterluv.com/matchme/adopt/PINE/Dog"
     },
     {
+      "id": "278",
+      "name": "Honey Bunny",
+      "species": "Dog",
+      "breed": "Terrier, Yorkshire, Yorkie",
+      "age": "7 years",
+      "sex": "Female",
+      "weight_lbs": "20",
+      "status": "Available In-Foster",
+      "photo": "https://new-s3.shelterluv.com/profile-pictures/b3d2f4083837bbf92d0a048989ce9493/9d60d2681f2ee30fc087d7132395d6e9.jpeg",
+      "photos": [
+        "https://new-s3.shelterluv.com/profile-pictures/b3d2f4083837bbf92d0a048989ce9493/9d60d2681f2ee30fc087d7132395d6e9.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/81b4ae2c25c2beb9cdcd597856de00c7/af09fba24cd252059aae71819765a4e3.jpg",
+        "https://new-s3.shelterluv.com/profile-pictures/5e4400d4efa88ccdfaced1bfa29000bc/ebd45956f7c87d0656aeb11a558028c4.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/0d9872bdf90a28b732f32666e1fdaeb1/421c916155ff904c909bc58468c027a4.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/7685296ad79a0806c347ad38e43cdcce/dfe4ca60239da38df45787aedf57899b.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/408072995932770ac1715f046092c62c/4dbf8efef76e2b95cdce68d8cd51594d.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/b0cf48bb5adb9fd3035be8323fa7a10f/6f1aee3adc93cf9ca259509d882d9b8d.jpeg"
+      ],
+      "bio": "Meet “Honey Bunny”! She is a true love ❤️ We are not sure of her full backstory, but clearly she had many litters. No more for her. This is her time to thrive! We estimate her age about 6-8 years and 18 lbs. She is playful with other small dogs, loves to eat, give kisses, and snuggle. Her fur is growing back beautifully after the fleas were cleared. She is learning to trust and is nervous when she meets new people. A little time and patience brings out all the love from Honey Bunny. She is potty pad trained and working on outside elimination. She does not know how to walk on a leash so a secure yard would be ideal. Apply today to be considered for the opportunity to love on this sweet girl!",
+      "cta_url": "https://new.shelterluv.com/matchme/adopt/PINE/Dog"
+    },
+    {
       "id": "279",
       "name": "Tinsel",
       "species": "Dog",
@@ -701,27 +723,6 @@
         "https://new-s3.shelterluv.com/profile-pictures/c103327f36d198422031baaaa593aba4/baf3463538182a6ead7a2c7b0e897954.jpeg"
       ],
       "bio": "Teddy is the sweetest boy. He’s a little timid at first, but would love a dog friendly home. He is calm and gentle and would love a home where he can be a lap dog!",
-      "cta_url": "https://new.shelterluv.com/matchme/adopt/PINE/Dog"
-    },
-    {
-      "id": "287",
-      "name": "Belle",
-      "species": "Dog",
-      "breed": "Shih Tzu",
-      "age": "4 years",
-      "sex": "Female",
-      "weight_lbs": "13",
-      "status": "Available In-Foster",
-      "photo": "https://new-s3.shelterluv.com/profile-pictures/feae295eb9ab39f212f5dc9e74faeab7/1144d3ec07300ad65cb639b532eaecc7.jpeg",
-      "photos": [
-        "https://new-s3.shelterluv.com/profile-pictures/feae295eb9ab39f212f5dc9e74faeab7/1144d3ec07300ad65cb639b532eaecc7.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/456f23018cbd54334acb80ee94d628a0/79bfb4ef5e894fcb2d8353d8757d0ee7.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/1ef11fd7ab8756fef23bd3dbad1eebf9/36987b44604fcfc5a82cea34ed5f90d8.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/74f673015b27508a22f9b48b3ea3f49a/16567a6ece147e745606d93172b8fbda.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/963bf55a2dba2bbe9d6de8c0d30bc35b/c005621bcf7716e30b1a69d2bbaf7af3.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/f592c0432a3ad2c9a705841cc378d866/bdbbf75b69741cf27b66fcea4fff980b.jpeg"
-      ],
-      "bio": "Belle is a very sweet and loving girl who loves being held, cuddling in a warm lap, and sleeping in bed with her humans. She tends to bond more quickly with women. She must have another friendly dog in her home. A securely fenced yard is required, as Belle is not leash trained. She is housebroken and does not use a crate.  She would do well with someone who is home often and can give her lots of attention and affection 🩷",
       "cta_url": "https://new.shelterluv.com/matchme/adopt/PINE/Dog"
     },
     {
