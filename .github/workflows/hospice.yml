@@ -8,6 +8,10 @@ on:
 permissions:
   contents: write        # Required so GitHub Actions can commit updated JSON files
 
+concurrency:
+  group: update-website-feeds
+  cancel-in-progress: false
+
 jobs:
   update-feeds:
     runs-on: ubuntu-latest
@@ -37,7 +41,7 @@ jobs:
           git add fospice.json adoptables.json stats.json
           if [ -n "$(git status --porcelain fospice.json adoptables.json stats.json)" ]; then
             git commit -m "Update website feeds"
-            git pull --rebase --autostash origin main
+            git pull --rebase --autostash -X theirs origin main
             git push
           else
             echo "No changes to website feeds"
