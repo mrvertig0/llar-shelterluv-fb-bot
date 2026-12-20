@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-20T16:41:53.070987Z",
+  "updated_at": "2026-12-20T16:48:08.745931Z",
   "count": 44,
   "pets": [
     {
       "id": "54",
       "name": "Weller",
-      "species": "",
+      "species": "Cat",
       "breed": "American Shorthair",
       "age": "11 months",
       "sex": "Male",
@@ -23,7 +23,7 @@
     {
       "id": "56",
       "name": "Booker",
-      "species": "",
+      "species": "Cat",
       "breed": "American Shorthair",
       "age": "11 months",
       "sex": "Male",
@@ -41,7 +41,7 @@
     {
       "id": "82",
       "name": "Piggy smalls *medical adoption",
-      "species": "",
+      "species": "Dog",
       "breed": "Terrier, Yorkshire, Yorkie",
       "age": "8 years, 8 months",
       "sex": "Male",
@@ -56,12 +56,12 @@
         "https://new-s3.shelterluv.com/profile-pictures/d76368ce9a75855fe28aff3b62fca4c5/c4893ffd68dbfec2b6b4028c8e5ee953.jpg"
       ],
       "bio": "Piggy is a nine-year-old 10 pound Yorkie mix. His name is Piggy because he snorts all the time. Piggy has severe collapsing trachea along with some other nasal issues which cause him to snort like a pig. Because of his severity of collapsing trachea, he cannot go on walks and does not do well outside of the home where he gets excited. He is potty trained, and will go outside to go to the bathroom, but cannot be on leash and will need a fenced in yard. He also requires a low fat prescription kibble diet to prevent his upset tummy! For his throat, he does get regular medication as well to keep it controlled. Overall, he’s a very sweet boy and the noise is very endearing, but it will take maintenance and continued vet care, especially as he continues to age.",
-      "cta_url": "https://new.shelterluv.com/matchme/adopt/PINE/Cat"
+      "cta_url": "https://new.shelterluv.com/matchme/adopt/PINE/Dog"
     },
     {
       "id": "93",
       "name": "Barbara",
-      "species": "",
+      "species": "Cat",
       "breed": "Domestic Medium Hair",
       "age": "1 year, 7 months",
       "sex": "Female",
@@ -79,7 +79,7 @@
     {
       "id": "97",
       "name": "Granola Bar",
-      "species": "",
+      "species": "Cat",
       "breed": "Domestic Shorthair",
       "age": "8 months",
       "sex": "Female",
@@ -97,7 +97,7 @@
     {
       "id": "99",
       "name": "Cream Puff",
-      "species": "",
+      "species": "Dog",
       "breed": "Chihuahua",
       "age": "10 years, 7 months",
       "sex": "Male",
@@ -112,12 +112,12 @@
         "https://new-s3.shelterluv.com/profile-pictures/5bd0c6a1353ec27f3aaef8db607d65f9/1124febbaf7a15d749181cd033e0c6f4.jpg"
       ],
       "bio": "",
-      "cta_url": "https://new.shelterluv.com/matchme/adopt/PINE/Cat"
+      "cta_url": "https://new.shelterluv.com/matchme/adopt/PINE/Dog"
     },
     {
       "id": "101",
       "name": "Mr. Pickles",
-      "species": "",
+      "species": "Dog",
       "breed": "Spaniel, American Cocker",
       "age": "5 years, 7 months",
       "sex": "Male",
@@ -137,12 +137,12 @@
         "https://new-s3.shelterluv.com/profile-pictures/1c15f87e690223a941b15e4966afb90f/478bcdb9e8de1ccc1d4f129939eb0d56.jpg"
       ],
       "bio": "",
-      "cta_url": "https://new.shelterluv.com/matchme/adopt/PINE/Cat"
+      "cta_url": "https://new.shelterluv.com/matchme/adopt/PINE/Dog"
     },
     {
       "id": "102",
       "name": "Scout",
-      "species": "",
+      "species": "Cat",
       "breed": "American Shorthair",
       "age": "8 months",
       "sex": "Female",
@@ -162,7 +162,7 @@
     {
       "id": "104",
       "name": "Ranger",
-      "species": "",
+      "species": "Cat",
       "breed": "American Shorthair",
       "age": "8 months",
       "sex": "Male",
@@ -181,7 +181,7 @@
     {
       "id": "163",
       "name": "Bonnie",
-      "species": "",
+      "species": "Dog",
       "breed": "Terrier, Silky/Poodle, Miniature",
       "age": "8 years, 5 months",
       "sex": "Female",
@@ -199,12 +199,12 @@
         "https://new-s3.shelterluv.com/profile-pictures/f8cb9cbda094b07d2789a13030bdc798/cde56e01f1ece672e221030ac15d4900.jpeg"
       ],
       "bio": "Bonnie is an 8 year old petite poodle mix. She is extremely affectionate, smart, friendly, and happy. She is crate trained and potty trained!!! She will require a fenced in yard, because she loves wandering around. Prefers to be with submissive dogs.",
-      "cta_url": "https://new.shelterluv.com/matchme/adopt/PINE/Cat"
+      "cta_url": "https://new.shelterluv.com/matchme/adopt/PINE/Dog"
     },
     {
       "id": "182",
       "name": "Phoenix",
-      "species": "",
+      "species": "Dog",
       "breed": "Terrier, American Staffordshire",
       "age": "1 year, 11 months",
       "sex": "Female",
@@ -225,12 +225,12 @@
         "https://new-s3.shelterluv.com/profile-pictures/3d266ef8d07a4c26897730e7b196148a/6c4d3d9ccc96a7d64317d792d8ad255a.jpg"
       ],
       "bio": "",
-      "cta_url": "https://new.shelterluv.com/matchme/adopt/PINE/Cat"
+      "cta_url": "https://new.shelterluv.com/matchme/adopt/PINE/Dog"
     },
     {
       "id": "185",
       "name": "Mickey",
-      "species": "",
+      "species": "Dog",
       "breed": "Poodle, Miniature",
       "age": "6 years, 4 months",
       "sex": "Male",
@@ -249,12 +249,12 @@
         "https://new-s3.shelterluv.com/profile-pictures/3e8e65a128a2c7443b5d60eb17994945/eddf60caa304bd7eeb1c6f09d33ce55b.jpeg"
       ],
       "bio": "",
-      "cta_url": "https://new.shelterluv.com/matchme/adopt/PINE/Cat"
+      "cta_url": "https://new.shelterluv.com/matchme/adopt/PINE/Dog"
     },
     {
       "id": "187",
       "name": "Coco",
-      "species": "",
+      "species": "Dog",
       "breed": "Corgi, Pembroke Welsh",
       "age": "11 years, 4 months",
       "sex": "Male",
@@ -273,12 +273,12 @@
         "https://new-s3.shelterluv.com/profile-pictures/ef6ec1850179c05efcacb223204ad963/7469c6f010cbde43f815f6f6cd3f23ec.jpg"
       ],
       "bio": "Coco is an absolutely delightful little man! This cutie found himself in the shelter when his longtime owner passed away. He’s known nothing but love in his life and is looking for someone to make sure it stays that way! \n\nCoco is 17 lbs, 11 years old, and still has some good pep in his step! He loves to go for walks and on adventures with you.  He’s the perfect gentleman in public and in the car! At home, he’s does well being left out of a crate when you aren’t home. He just naps on his dog bed! He is housebroken and does just fine at home if you’re gone for the day at work. \n\nCoco gets along well with everyone! Kids, cats, dogs, seniors! He is happy to go with the flow of any routine!",
-      "cta_url": "https://new.shelterluv.com/matchme/adopt/PINE/Cat"
+      "cta_url": "https://new.shelterluv.com/matchme/adopt/PINE/Dog"
     },
     {
       "id": "198",
       "name": "Hugh Heff",
-      "species": "",
+      "species": "Dog",
       "breed": "Terrier, Yorkshire, Yorkie",
       "age": "9 years, 4 months",
       "sex": "Male",
@@ -293,12 +293,12 @@
         "https://new-s3.shelterluv.com/profile-pictures/9893910b21d66dd3e467d637fc412f7a/5232c61325830e48eab3e55426975ab2.png"
       ],
       "bio": "",
-      "cta_url": "https://new.shelterluv.com/matchme/adopt/PINE/Cat"
+      "cta_url": "https://new.shelterluv.com/matchme/adopt/PINE/Dog"
     },
     {
       "id": "207",
       "name": "Blossom",
-      "species": "",
+      "species": "Cat",
       "breed": "Domestic Shorthair",
       "age": "6 months",
       "sex": "Female",
@@ -315,7 +315,7 @@
     {
       "id": "208",
       "name": "Bubbles",
-      "species": "",
+      "species": "Cat",
       "breed": "Domestic Shorthair",
       "age": "6 months",
       "sex": "Female",
@@ -333,7 +333,7 @@
     {
       "id": "209",
       "name": "Buttercup",
-      "species": "",
+      "species": "Cat",
       "breed": "Domestic Shorthair",
       "age": "6 months",
       "sex": "Female",
@@ -350,7 +350,7 @@
     {
       "id": "221",
       "name": "Macadamia",
-      "species": "",
+      "species": "Cat",
       "breed": "Domestic Shorthair",
       "age": "8 months",
       "sex": "Female",
@@ -369,7 +369,7 @@
     {
       "id": "222",
       "name": "Freddy",
-      "species": "",
+      "species": "Cat",
       "breed": "Domestic Shorthair",
       "age": "6 months",
       "sex": "Male",
@@ -385,7 +385,7 @@
     {
       "id": "224",
       "name": "Boo",
-      "species": "",
+      "species": "Cat",
       "breed": "Domestic Shorthair",
       "age": "8 months",
       "sex": "Male",
@@ -402,7 +402,7 @@
     {
       "id": "230",
       "name": "Cricket",
-      "species": "",
+      "species": "Dog",
       "breed": "Chihuahua, Short Coat/Dachshund",
       "age": "6 months",
       "sex": "Female",
@@ -414,12 +414,12 @@
         "https://new-s3.shelterluv.com/profile-pictures/d162e6e2e02e5349c0bccdb0ed6aeca7/6c54e6e37edab41141aa817cefa8e22b.jpeg"
       ],
       "bio": "Cricket is a SWEET, 7 pound year old chi-weenie. She is TINY and full grown. What makes her so special is that she does not have her front legs. She gets around wonderful on her back legs, and has no trouble scooting. She does have a wheel chair that will go with her as well! She loves dogs and cats and to be around her people!",
-      "cta_url": "https://new.shelterluv.com/matchme/adopt/PINE/Cat"
+      "cta_url": "https://new.shelterluv.com/matchme/adopt/PINE/Dog"
     },
     {
       "id": "231",
       "name": "Buck",
-      "species": "",
+      "species": "Dog",
       "breed": "Shih Tzu/Poodle, Miniature",
       "age": "1 year, 2 months",
       "sex": "Male",
@@ -434,12 +434,12 @@
         "https://new-s3.shelterluv.com/profile-pictures/f5f16436bb2e9d3ec6e270ea0acca9ca/8759d56773caf8434c3b29012d73e957.jpeg"
       ],
       "bio": "",
-      "cta_url": "https://new.shelterluv.com/matchme/adopt/PINE/Cat"
+      "cta_url": "https://new.shelterluv.com/matchme/adopt/PINE/Dog"
     },
     {
       "id": "232",
       "name": "Meep",
-      "species": "",
+      "species": "Cat",
       "breed": "Domestic Shorthair",
       "age": "3 months",
       "sex": "Male",
@@ -455,7 +455,7 @@
     {
       "id": "237",
       "name": "Karen",
-      "species": "",
+      "species": "Cat",
       "breed": "Domestic Longhair",
       "age": "4 years, 2 months",
       "sex": "Female",
@@ -473,7 +473,7 @@
     {
       "id": "239",
       "name": "Zinnia",
-      "species": "",
+      "species": "Cat",
       "breed": "Domestic Medium Hair",
       "age": "3 months",
       "sex": "Male",
@@ -491,7 +491,7 @@
     {
       "id": "253",
       "name": "Beanie",
-      "species": "",
+      "species": "Dog",
       "breed": "Chihuahua",
       "age": "2 years, 1 month",
       "sex": "Male",
@@ -507,12 +507,12 @@
         "https://new-s3.shelterluv.com/profile-pictures/edeec8c31f6027ebb949ac43b3be3d41/79357c28c0e09f8dc0165793f807d213.jpeg"
       ],
       "bio": "",
-      "cta_url": "https://new.shelterluv.com/matchme/adopt/PINE/Cat"
+      "cta_url": "https://new.shelterluv.com/matchme/adopt/PINE/Dog"
     },
     {
       "id": "259",
       "name": "Scooter",
-      "species": "",
+      "species": "Dog",
       "breed": "Shih Tzu",
       "age": "3 years, 1 month",
       "sex": "Male",
@@ -526,12 +526,12 @@
         "https://new-s3.shelterluv.com/profile-pictures/1a27f29fa4428f926087949731c53d33/9bdc4398e8e53b32869de4090a4f34bd.jpeg"
       ],
       "bio": "Scooter is a three year-old 12 pound Shih Tzu. He is very sweet and loves dogs and humans. He is a little bit shy and needs time to warm up but is a loving dog. He recently had an eye removed and is doing really well. He will require a fenced in yard because he has never learned how to walk on a leash.",
-      "cta_url": "https://new.shelterluv.com/matchme/adopt/PINE/Cat"
+      "cta_url": "https://new.shelterluv.com/matchme/adopt/PINE/Dog"
     },
     {
       "id": "265",
       "name": "Lilac",
-      "species": "",
+      "species": "Cat",
       "breed": "Domestic Medium Hair",
       "age": "3 months",
       "sex": "Female",
@@ -551,7 +551,7 @@
     {
       "id": "266",
       "name": "Rose",
-      "species": "",
+      "species": "Cat",
       "breed": "Domestic Longhair",
       "age": "3 months",
       "sex": "Female",
@@ -569,7 +569,7 @@
     {
       "id": "267",
       "name": "Chloe",
-      "species": "",
+      "species": "Dog",
       "breed": "Poodle, Toy",
       "age": "1 year, 7 months",
       "sex": "Female",
@@ -588,12 +588,12 @@
         "https://new-s3.shelterluv.com/profile-pictures/1119be21fa08cfe9b37df383c7ebf995/7ef7333332063cb220d0b662e14788c0.jpeg"
       ],
       "bio": "# 🐾 Meet Gigi & Chloe! 🐾\n**Double the Poodles, Double the Love! ❤️**\n\nSome things are just better together, and Gigi and Chloe are proof! These adorable 1.5-year-old twin poodles are a bonded pair who are looking for a forever home where they can stay side by side. They MUST be adopted together!\n\nWhile they may look alike, these two girls have their own unique personalities.\n\n💕 **Chloe** is the social butterfly of the duo! She loves everyone she meets and is always happy to make a new friend.\n\n💕 **Gigi** is as sweet as pie! She's a little shy and takes some time to warm up, but once she feels comfortable, her gentle, loving personality shines through.\n\nTogether, they are the perfect combination of playful and cuddly! They love to play, have fun, and then curl up for some quality snuggle time.\n\nThe girls are wonderful with:\n- 🧒 Children\n- 🐶 Other dogs\n- 🐱 Cats\n\nTheir ideal home would be one where someone is home for most of the day. These girls absolutely adore their people and thrive on companionship. They aren't looking for a home where they'll be alone for long stretches of time.\n\nGigi and Chloe have so much love to give, and we're hoping to find someone who has room in their heart for TWO!\n\n**Two little shadows, four paws each, and a lifetime of love waiting to happen. Could you be their happily ever after?** 🏡❤️\n\n🐾 **Gigi & Chloe are a bonded pair and must be adopted together!**",
-      "cta_url": "https://new.shelterluv.com/matchme/adopt/PINE/Cat"
+      "cta_url": "https://new.shelterluv.com/matchme/adopt/PINE/Dog"
     },
     {
       "id": "268",
       "name": "Gigi",
-      "species": "",
+      "species": "Dog",
       "breed": "Poodle, Toy",
       "age": "1 year, 7 months",
       "sex": "Female",
@@ -609,12 +609,12 @@
         "https://new-s3.shelterluv.com/profile-pictures/1edd61d65ed7fb96384913c3bad81df3/59c7c71a613d0dbba45d8d14263dadf1.jpeg"
       ],
       "bio": "# 🐾 Meet Gigi & Chloe! 🐾\n**Double the Poodles, Double the Love! ❤️**\n\nSome things are just better together, and Gigi and Chloe are proof! These adorable 1.5-year-old twin poodles are a bonded pair who are looking for a forever home where they can stay side by side. They MUST be adopted together!\n\nWhile they may look alike, these two girls have their own unique personalities.\n\n💕 **Chloe** is the social butterfly of the duo! She loves everyone she meets and is always happy to make a new friend.\n\n💕 **Gigi** is as sweet as pie! She's a little shy and takes some time to warm up, but once she feels comfortable, her gentle, loving personality shines through.\n\nTogether, they are the perfect combination of playful and cuddly! They love to play, have fun, and then curl up for some quality snuggle time.\n\nThe girls are wonderful with:\n- 🧒 Children\n- 🐶 Other dogs\n- 🐱 Cats\n\nTheir ideal home would be one where someone is home for most of the day. These girls absolutely adore their people and thrive on companionship. They aren't looking for a home where they'll be alone for long stretches of time.\n\nGigi and Chloe have so much love to give, and we're hoping to find someone who has room in their heart for TWO!\n\n**Two little shadows, four paws each, and a lifetime of love waiting to happen. Could you be their happily ever after?** 🏡❤️\n\n🐾 **Gigi & Chloe are a bonded pair and must be adopted together!**",
-      "cta_url": "https://new.shelterluv.com/matchme/adopt/PINE/Cat"
+      "cta_url": "https://new.shelterluv.com/matchme/adopt/PINE/Dog"
     },
     {
       "id": "275",
       "name": "Touille",
-      "species": "",
+      "species": "Dog",
       "breed": "Chihuahua",
       "age": "14 years, 1 month",
       "sex": "Female",
@@ -626,12 +626,12 @@
         "https://new-s3.shelterluv.com/profile-pictures/cdaf69156248683e07dfca50ba0c628d/19cd112fa364ad1ffb258e0bed22ae07.jpeg"
       ],
       "bio": "",
-      "cta_url": "https://new.shelterluv.com/matchme/adopt/PINE/Cat"
+      "cta_url": "https://new.shelterluv.com/matchme/adopt/PINE/Dog"
     },
     {
       "id": "279",
       "name": "Tinsel",
-      "species": "",
+      "species": "Dog",
       "breed": "Terrier, Yorkshire, Yorkie",
       "age": "6 years",
       "sex": "Male",
@@ -645,12 +645,12 @@
         "https://new-s3.shelterluv.com/profile-pictures/b60d24e579b444b04ecb38ff670b7c3f/25dcd85393f0d0750c5c5ff1793dc1f7.jpeg"
       ],
       "bio": "Meet Tinsel! 🎄\n\nTinsel is a 6-year-old, 12-pound Yorkie who is currently on a hair growth journey! When he came to Longleaf, he was so severely matted that he needed to be completely shaved. We can't wait to see his handsome coat grow back.\n\nTinsel is a sweet little gentleman with lots of personality. He's house trained, sleeps through the night in his favorite chair and politely lets his foster know when it's time to go outside.\n\nHe's crate trained, walks beautifully on a leash, loves being outdoors and gets along well with other dogs. He can be a little protective of his food and favorite chews if another dog tries to take them, but he happily eats alongside his foster sibling.\n\nHis absolute favorite thing? His blanket! He loves to burrow underneath it until he's completely wrapped up and cozy.\n\nTinsel is ready for a forever home with plenty of blankets, outdoor adventures and love. ❤️",
-      "cta_url": "https://new.shelterluv.com/matchme/adopt/PINE/Cat"
+      "cta_url": "https://new.shelterluv.com/matchme/adopt/PINE/Dog"
     },
     {
       "id": "283",
       "name": "Sasha",
-      "species": "",
+      "species": "Dog",
       "breed": "Shih Tzu/Shih Tzu",
       "age": "9 years",
       "sex": "Female",
@@ -665,12 +665,12 @@
         "https://new-s3.shelterluv.com/profile-pictures/4ac8c105200e53814ab77396d90ac8ab/55486e60db2b9621780af202d5937b80.jpeg"
       ],
       "bio": "Sasha is a 9 year old, 8 lb Shih Tzu. She came from a hoarding case and likes being around other dogs who give her enough space but are good company. She isn’t great at leash skills, but is trying. A fenced yard is preferred. She has dry eye that will need daily prescription eye drops. She would love a lap she can sit in forever! She is located in Hillsborough, NC and transportation is not provided.",
-      "cta_url": "https://new.shelterluv.com/matchme/adopt/PINE/Cat"
+      "cta_url": "https://new.shelterluv.com/matchme/adopt/PINE/Dog"
     },
     {
       "id": "285",
       "name": "Pumpkin",
-      "species": "",
+      "species": "Dog",
       "breed": "Shih Tzu",
       "age": "4 years",
       "sex": "Female",
@@ -683,12 +683,12 @@
         "https://new-s3.shelterluv.com/profile-pictures/9bc0e8e0ba77485516bff3b69d457351/cada6c2593e269362ba9b1e2bdb60ac4.jpeg"
       ],
       "bio": "Pumpkin and Scooter are great friends, from the same hoarding case. They are healing together, and Scooter really does better having Pumpkin around. We would prefer they are adopted together. They are 2-4 yrs. old and both under 12 lbs. They are up to date on vaccines, spay/neutered, and have had dentals. They REQUIRE a fenced in yard. They are NOT leash trained, and are not doing well at it.",
-      "cta_url": "https://new.shelterluv.com/matchme/adopt/PINE/Cat"
+      "cta_url": "https://new.shelterluv.com/matchme/adopt/PINE/Dog"
     },
     {
       "id": "286",
       "name": "Teddy",
-      "species": "",
+      "species": "Dog",
       "breed": "Shih Tzu",
       "age": "9 years",
       "sex": "Male",
@@ -701,12 +701,12 @@
         "https://new-s3.shelterluv.com/profile-pictures/c103327f36d198422031baaaa593aba4/baf3463538182a6ead7a2c7b0e897954.jpeg"
       ],
       "bio": "Teddy is the sweetest boy. He’s a little timid at first, but would love a dog friendly home. He is calm and gentle and would love a home where he can be a lap dog!",
-      "cta_url": "https://new.shelterluv.com/matchme/adopt/PINE/Cat"
+      "cta_url": "https://new.shelterluv.com/matchme/adopt/PINE/Dog"
     },
     {
       "id": "287",
       "name": "Belle",
-      "species": "",
+      "species": "Dog",
       "breed": "Shih Tzu",
       "age": "4 years",
       "sex": "Female",
@@ -722,12 +722,12 @@
         "https://new-s3.shelterluv.com/profile-pictures/f592c0432a3ad2c9a705841cc378d866/bdbbf75b69741cf27b66fcea4fff980b.jpeg"
       ],
       "bio": "Belle is a very sweet and loving girl who loves being held, cuddling in a warm lap, and sleeping in bed with her humans. She tends to bond more quickly with women. She must have another friendly dog in her home. A securely fenced yard is required, as Belle is not leash trained. She is housebroken and does not use a crate.  She would do well with someone who is home often and can give her lots of attention and affection 🩷",
-      "cta_url": "https://new.shelterluv.com/matchme/adopt/PINE/Cat"
+      "cta_url": "https://new.shelterluv.com/matchme/adopt/PINE/Dog"
     },
     {
       "id": "290",
       "name": "Handsome",
-      "species": "",
+      "species": "Cat",
       "breed": "Domestic Medium Hair",
       "age": "4 years, 2 months",
       "sex": "Male",
@@ -745,7 +745,7 @@
     {
       "id": "291",
       "name": "Rocky",
-      "species": "",
+      "species": "Dog",
       "breed": "Terrier, American Pit Bull",
       "age": "1 month",
       "sex": "Male",
@@ -758,12 +758,12 @@
         "https://new-s3.shelterluv.com/profile-pictures/f8fa0c11468792ccf314015bf814026b/33c64637767ae927cc4178c8f82a9df1.jpeg"
       ],
       "bio": "My name is Rocky and I’m a very sweet little puppy! I am missing my ear - but it just makes me extra cute! I love all people, dogs and kids! I’m learning crate training and house training and doing well!",
-      "cta_url": "https://new.shelterluv.com/matchme/adopt/PINE/Cat"
+      "cta_url": "https://new.shelterluv.com/matchme/adopt/PINE/Dog"
     },
     {
       "id": "297",
       "name": "Bingo",
-      "species": "",
+      "species": "Dog",
       "breed": "Chihuahua/Terrier",
       "age": "2 months",
       "sex": "Male",
@@ -777,12 +777,12 @@
         "https://new-s3.shelterluv.com/profile-pictures/59a8d5db95abc7ef24ffc9b45f846d71/7d016656da9c68b5cc23dbc5c5ac1e42.jpeg"
       ],
       "bio": "",
-      "cta_url": "https://new.shelterluv.com/matchme/adopt/PINE/Cat"
+      "cta_url": "https://new.shelterluv.com/matchme/adopt/PINE/Dog"
     },
     {
       "id": "298",
       "name": "Bella",
-      "species": "",
+      "species": "Dog",
       "breed": "Chihuahua",
       "age": "2 years",
       "sex": "Female",
@@ -794,12 +794,12 @@
         "https://new-s3.shelterluv.com/profile-pictures/e0a095e65476078d917789b967b75342/b49d123ac4b271bfd5416ed9485ed81a.jpeg"
       ],
       "bio": "",
-      "cta_url": "https://new.shelterluv.com/matchme/adopt/PINE/Cat"
+      "cta_url": "https://new.shelterluv.com/matchme/adopt/PINE/Dog"
     },
     {
       "id": "299",
       "name": "Pichy",
-      "species": "",
+      "species": "Dog",
       "breed": "Havanese",
       "age": "4 years",
       "sex": "Male",
@@ -813,12 +813,12 @@
         "https://new-s3.shelterluv.com/profile-pictures/ca9d9d0f72c5c08ff6131d345056e540/37ad8a7e09522286ecf2cd3110fb4984.jpg"
       ],
       "bio": "Pichy and Pachy are bonded 4 year old Havenese brothers. They are both under 10 pounds and very sweet. Their owner died and they are looking for a new forever home! They are a little shy but warm up quick and are sweet.",
-      "cta_url": "https://new.shelterluv.com/matchme/adopt/PINE/Cat"
+      "cta_url": "https://new.shelterluv.com/matchme/adopt/PINE/Dog"
     },
     {
       "id": "300",
       "name": "Pachy",
-      "species": "",
+      "species": "Dog",
       "breed": "Havanese",
       "age": "4 years",
       "sex": "Male",
@@ -832,12 +832,12 @@
         "https://new-s3.shelterluv.com/profile-pictures/89e693abddbfab10431f404fe4691f07/bce49836f72c1ad9c1717c73f4a952c7.jpg"
       ],
       "bio": "Pichy and Pachy are bonded 4 year old Havenese brothers. They are both under 10 pounds and very sweet. Their owner died and they are looking for a new forever home! They are a little shy but warm up quick and are sweet.",
-      "cta_url": "https://new.shelterluv.com/matchme/adopt/PINE/Cat"
+      "cta_url": "https://new.shelterluv.com/matchme/adopt/PINE/Dog"
     },
     {
       "id": "301",
       "name": "Turkey",
-      "species": "",
+      "species": "Dog",
       "breed": "Pomeranian/Chihuahua",
       "age": "1 year",
       "sex": "Male",
@@ -850,7 +850,7 @@
         "https://new-s3.shelterluv.com/profile-pictures/cd805b9133f6c97191c9588ac76dbacc/bebfda3fbd769cd945c62843607b2916.jpeg"
       ],
       "bio": "Turkey is a sweet, FLUFFY, 1 year old pomchi! He loves to play, likes other dogs and people. He is shy at first but warms up VERY QUICK and is a total love bug. He has a little wiggle butt that shows how happy he is. He really does not understand a leash and has a very hard time on one, so will need leash training and a fenced yard for now.",
-      "cta_url": "https://new.shelterluv.com/matchme/adopt/PINE/Cat"
+      "cta_url": "https://new.shelterluv.com/matchme/adopt/PINE/Dog"
     }
   ]
 }

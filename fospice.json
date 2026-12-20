@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-20T16:41:53.070987Z",
+  "updated_at": "2026-12-20T16:48:08.745931Z",
   "count": 8,
   "pets": [
     {
       "id": "87",
       "name": "Banjo",
-      "species": "",
+      "species": "Dog",
       "breed": "Terrier, Cairn",
       "age": "5 years, 7 months",
       "sex": "Male",
@@ -22,12 +22,12 @@
         "https://new-s3.shelterluv.com/profile-pictures/00b2589d101795cacc191334b1d9f9ea/6a91868396b372ee7a27909eae4a1fa7.jpg"
       ],
       "bio": "",
-      "cta_url": "https://new.shelterluv.com/matchme/adopt/PINE/Cat"
+      "cta_url": "https://new.shelterluv.com/matchme/adopt/PINE/Dog"
     },
     {
       "id": "135",
       "name": "Toro",
-      "species": "",
+      "species": "Dog",
       "breed": "Bulldog, French",
       "age": "5 years, 6 months",
       "sex": "Male",
@@ -42,12 +42,12 @@
         "https://new-s3.shelterluv.com/profile-pictures/3c8c11fa9123c63779c6929872cee33f/db08ed3c61ca5a8f6c7b32ec2fd29d2f.jpg"
       ],
       "bio": "",
-      "cta_url": "https://new.shelterluv.com/matchme/adopt/PINE/Cat"
+      "cta_url": "https://new.shelterluv.com/matchme/adopt/PINE/Dog"
     },
     {
       "id": "184",
       "name": "Cowboy",
-      "species": "",
+      "species": "Dog",
       "breed": "Chihuahua",
       "age": "12 years, 4 months",
       "sex": "Male",
@@ -60,12 +60,12 @@
         "https://new-s3.shelterluv.com/profile-pictures/21600c4518f78c0b23b5a6ec13a0b31f/8d24fec2208f287e71dcc2e7bb27b70d.jpg"
       ],
       "bio": "",
-      "cta_url": "https://new.shelterluv.com/matchme/adopt/PINE/Cat"
+      "cta_url": "https://new.shelterluv.com/matchme/adopt/PINE/Dog"
     },
     {
       "id": "189",
       "name": "Junie",
-      "species": "",
+      "species": "Dog",
       "breed": "Poodle, Miniature",
       "age": "13 years, 6 months",
       "sex": "Female",
@@ -78,12 +78,12 @@
         "https://new-s3.shelterluv.com/profile-pictures/a065c699267fc7e734e9b20c1707a710/b1a29951345f20082841f8bb69367e6b.jpg"
       ],
       "bio": "",
-      "cta_url": "https://new.shelterluv.com/matchme/adopt/PINE/Cat"
+      "cta_url": "https://new.shelterluv.com/matchme/adopt/PINE/Dog"
     },
     {
       "id": "191",
       "name": "Isabelle",
-      "species": "",
+      "species": "Dog",
       "breed": "Beagle",
       "age": "10 years, 4 months",
       "sex": "Female",
@@ -95,12 +95,12 @@
         "https://new-s3.shelterluv.com/profile-pictures/d264ccc6e4f0d14194c043f351f84305/a57174155c6a12049b26aa39643cb543.jpg"
       ],
       "bio": "",
-      "cta_url": "https://new.shelterluv.com/matchme/adopt/PINE/Cat"
+      "cta_url": "https://new.shelterluv.com/matchme/adopt/PINE/Dog"
     },
     {
       "id": "205",
       "name": "Madelyn",
-      "species": "",
+      "species": "Dog",
       "breed": "Terrier, Yorkshire, Yorkie",
       "age": "12 years, 6 months",
       "sex": "Female",
@@ -111,12 +111,12 @@
         "https://new-s3.shelterluv.com/profile-pictures/346681e1c0f91f4ddb5006b926ea64bd/905560cce4f701cbfc87c299b7d3cd42.jpg"
       ],
       "bio": "",
-      "cta_url": "https://new.shelterluv.com/matchme/adopt/PINE/Cat"
+      "cta_url": "https://new.shelterluv.com/matchme/adopt/PINE/Dog"
     },
     {
       "id": "227",
       "name": "Louise",
-      "species": "",
+      "species": "Dog",
       "breed": "Terrier, Yorkshire, Yorkie",
       "age": "8 years, 3 months",
       "sex": "Female",
@@ -127,12 +127,12 @@
         "https://new-s3.shelterluv.com/profile-pictures/c88234c0e0b12807fc457a28b764917c/55a5bd62aacff82769c168d2cac277ba.jpeg"
       ],
       "bio": "",
-      "cta_url": "https://new.shelterluv.com/matchme/adopt/PINE/Cat"
+      "cta_url": "https://new.shelterluv.com/matchme/adopt/PINE/Dog"
     },
     {
       "id": "281",
       "name": "Manny",
-      "species": "",
+      "species": "Dog",
       "breed": "Chihuahua",
       "age": "18 years",
       "sex": "Male",
@@ -146,7 +146,7 @@
         "https://new-s3.shelterluv.com/profile-pictures/2e1bd187236bc6ff210249d669b6b5ca/8f3b91255ff0aaa69fc39c052d144012.jpeg"
       ],
       "bio": "Meet sweet 18 year old Manny! Don’t let the number fool you, Manny gets around just fine! He is potty, trained, loves to be in your lap, enjoys the company of other dogs, and is a wonderful houseguest. He would love a retirement home where he can live without his final years. He has no major health concerns other than a heart murmur that he takes medication for. Are you his forever?",
-      "cta_url": "https://new.shelterluv.com/matchme/adopt/PINE/Cat"
+      "cta_url": "https://new.shelterluv.com/matchme/adopt/PINE/Dog"
     }
   ]
 }
