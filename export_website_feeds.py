@@ -116,20 +116,6 @@ def write_stats(filename, adoptables, fospice, adopted_2027):
         "updated_at": datetime.datetime.now(datetime.timezone.utc).isoformat().replace("+00:00", "Z"),
         "dogs_available": dogs,
         "cats_available": cats,
-        "fospice_count": len(f
-def write_stats(filename, adoptables, fospice, adopted_2027):
-    dogs = sum(
-        1 for p in adoptables
-        if "dog" in p["species"].lower() or "canine" in p["species"].lower() or "pup" in p["species"].lower()
-    )
-    cats = sum(
-        1 for p in adoptables
-        if "cat" in p["species"].lower() or "feline" in p["species"].lower() or "kit" in p["species"].lower()
-    )
-    payload = {
-        "updated_at": datetime.datetime.now(datetime.timezone.utc).isoformat().replace("+00:00", "Z"),
-        "dogs_available": dogs,
-        "cats_available": cats,
         "fospice_count": len(fospice),
         "total_in_care": len(adoptables) + len(fospice),
         "adopted_2027": adopted_2027,
