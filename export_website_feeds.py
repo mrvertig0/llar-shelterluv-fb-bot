@@ -112,3 +112,51 @@ def main():
     for pet in animals:
         status = (pet.get("Status") or "").strip()
         species = (pet.get("Species") or "").strip().lower()
+
+        if status not in OUTCOME_STATUSES:
+            total_in_care += 1
+
+        if status == AVAILABLE_STATUS:
+            adoptables.append(serialize_pet(pet))
+            if species == "dog":
+                dogs_available += 1
+            elif species == "cat":
+                cats_available += 1
+        elif status == MEDICAL_STATUS:
+            medical_count += 1
+        elif status in FOSPICE_STATUSES or "hospice" in status.lower() or "sanctuary" in status.lower():
+            fospice.append(serialize_pet(pet))
+
+    write_json(
+        ADOPTABLES_FILE,
+        {"updated_at": now_iso, "count": len(adoptables), "pets": adoptables},
+    )
+    write_json(
+        FOSPICE_FILE,
+        {"updated_at": now_iso, "count": len(fospice), "pets": fospice},
+    )
+
+    # Preserve existing adopted_2027 count if already tracked in stats.json
+    adopted_2027 = 0
+    if os.path.exists(STATS_FILE):
+        try:
+            with open(STATS_FILE, "r", encoding="utf-8") as f:
+                adopted_2027 = json.load(f).get("adopted_2027", 0)
+        except Exception:
+            pass
+
+    stats = {
+        "updated_at": now_iso,
+        "total_in_care": total_in_care,
+        "dogs_available": dogs_available,
+        "cats_available": cats_available,
+        "medical_count": medical_count,
+        "fospice_count": len(fospice),
+        "adopted_2027": adopted_2027,
+    }
+    write_json(STATS_FILE, stats)
+    print(f"Updated feeds: {json.dumps(stats)}")
+
+
+if __name__ == "__main__":
+    main()
