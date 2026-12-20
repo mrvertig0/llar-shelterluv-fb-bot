@@ -2,7 +2,7 @@ import datetime
 import json
 from post_pets import get_all_animals, format_age, TARGET_STATUS
 
-# Exact Shelterluv status string for Sanctuary/Hospice pets
+# Exact Shelterluv status strings
 FOSPICE_STATUSES = {"Hospice Foster (Fospice)"}
 ADOPTED_STATUSES = {"Healthy in Home", "Adopted"}
 STATS_YEAR = 2027
@@ -70,6 +70,28 @@ def serialize_pet(pet, is_fospice=False):
     }
 
 
+def count_adopted_in_year(animals, year=STATS_YEAR):
+    start_ts = int(datetime.datetime(year, 1, 1, tzinfo=datetime.timezone.utc).timestamp())
+    end_ts = int(datetime.datetime(year + 1, 1, 1, tzinfo=datetime.timezone.utc).timestamp())
+    count = 0
+
+    for pet in animals:
+        status = (pet.get("Status") or "").strip()
+        if status not in ADOPTED_STATUSES:
+            continue
+
+        ts = pet.get("LastUpdatedUnixTime") or 0
+        try:
+            ts = int(ts)
+        except (TypeError, ValueError):
+            ts = 0
+
+        if start_ts <= ts < end_ts:
+            count += 1
+
+    return count
+
+
 def write_feed(filename, pets):
     payload = {
         "updated_at": datetime.datetime.now(datetime.timezone.utc).isoformat().replace("+00:00", "Z"),
@@ -81,21 +103,17 @@ def write_feed(filename, pets):
     print(f"Wrote {len(pets)} pets to {filename}")
 
 
-def main():
-    animals = get_all_animals()
-    adoptables = []
-    fospice = []
-
-    for pet in animals:
-        status = (pet.get("Status") or "").strip()
-        if status == TARGET_STATUS:
-            adoptables.append(serialize_pet(pet, is_fospice=False))
-        elif status in FOSPICE_STATUSES:
-            fospice.append(serialize_pet(pet, is_fospice=True))
-
-    write_feed("adoptables.json", adoptables)
-    write_feed("fospice.json", fospice)
-
-
-if __name__ == "__main__":
-    main()
+def write_stats(filename, adoptables, fospice, adopted_2027):
+    dogs = sum(
+        1 for p in adoptables
+        if "dog" in p["species"].lower() or "canine" in p["species"].lower() or "pup" in p["species"].lower()
+    )
+    cats = sum(
+        1 for p in adoptables
+        if "cat" in p["species"].lower() or "feline" in p["species"].lower() or "kit" in p["species"].lower()
+    )
+    payload = {
+        "updated_at": datetime.datetime.now(datetime.timezone.utc).isoformat().replace("+00:00", "Z"),
+        "dogs_available": dogs,
+        "cats_available": cats,
+        "fospice_count": len(f
