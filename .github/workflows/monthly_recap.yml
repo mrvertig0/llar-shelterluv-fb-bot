@@ -1,0 +1,29 @@
+name: Monthly Rescue Recap Post
+
+on:
+  schedule:
+    - cron: "0 13 1 * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  recap:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install requests
+      - env:
+          SHELTERLUV_API_KEY: ${{ secrets.SHELTERLUV_API_KEY }}
+          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+          FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
+        run: python monthly_recap.py
+      - run: |
+          git config user.name "mrvertig0"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add blog_posts.json
+          git diff --quiet && git diff --staged --quiet || (git commit -m "Add monthly rescue recap post" && git push)
