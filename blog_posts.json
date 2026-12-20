@@ -1,6 +1,17 @@
 {
-  "updated_at": "2026-12-20T12:52:08.601364Z",
+  "updated_at": "2026-12-20T16:03:44.075282Z",
   "posts": [
+    {
+      "id": "adopted-246",
+      "category": "Happy Tails",
+      "title": "Happy Tails: Chickpea Has Found a Forever Home!",
+      "date": "2026-12-20T16:03:44.074851Z",
+      "image": "https://new-s3.shelterluv.com/profile-pictures/9ba4f71dfaf125fd3eceae2baa8604b5/3dcad59605deff17aefd67be0af75b55.jpeg",
+      "summary": "Congratulations to Chickpea and their new family in the Triangle Region of North Carolina.",
+      "body": "Chickpea has officially been adopted and is settling into their forever home! Thank you to everyone who fostered, cared for, and cheered on Chickpea along the way.",
+      "cta_label": "See More Adoptable Pets",
+      "cta_url": "https://www.longleafanimalrescue.org/adopt"
+    },
     {
       "id": "recap-2026-11",
       "category": "Monthly Recaps",
