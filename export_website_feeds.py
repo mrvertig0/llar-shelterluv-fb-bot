@@ -48,6 +48,35 @@ def get_all_animals():
     return animals
 
 
+def detect_species(pet):
+    raw = (
+        pet.get("Species")
+        or pet.get("Type")
+        or pet.get("AnimalType")
+        or ""
+    ).strip().lower()
+    if "dog" in raw or "canine" in raw:
+        return "Dog"
+    if "cat" in raw or "feline" in raw:
+        return "Cat"
+
+    # Fallback: infer from Breed if Shelterluv omits or varies Species
+    breed = (pet.get("Breed") or "").strip().lower()
+    if any(w in breed for w in (
+        "shorthair", "longhair", "medium hair", "domestic", "siamese",
+        "tabby", "calico", "ragdoll", "maine coon", "persian", "bengal",
+    )):
+        return "Cat"
+    if any(w in breed for w in (
+        "terrier", "poodle", "chihuahua", "shih tzu", "corgi", "spaniel",
+        "havanese", "dachshund", "pomeranian", "hound", "retriever",
+        "shepherd", "pit bull", "yorkie", "beagle", "boxer", "husky",
+        "labrador", "pug", "bulldog", "collie", "mix",
+    )):
+        return "Dog"
+    return "Other"
+
+
 def format_age(age_months):
     if age_months is None:
         return ""
@@ -65,7 +94,9 @@ def format_age(age_months):
 
 
 def serialize_pet(pet):
-    species = (pet.get("Species") or "").strip()
+    species = detect_species(pet)
+    cta_species = species if species in ("Dog", "Cat") else "Dog"
+
     cover = (pet.get("CoverPhoto") or "").strip()
     raw_photos = pet.get("Photos") or []
     photos = []
@@ -76,7 +107,6 @@ def serialize_pet(pet):
         if url and url not in photos:
             photos.append(url)
 
-    cta_species = "Dog" if species.lower() == "dog" else "Cat"
     return {
         "id": str(pet.get("ID", "")).strip(),
         "name": (pet.get("Name") or "Unknown").strip(),
@@ -112,16 +142,16 @@ def main():
     for pet in animals:
         status = (pet.get("Status") or "").strip()
         status_lower = status.lower()
-        species_lower = (pet.get("Species") or "").strip().lower()
+        species = detect_species(pet)
 
         if status not in OUTCOME_STATUSES:
             total_in_care += 1
 
         if status == AVAILABLE_STATUS or ("available in-foster" in status_lower and "unavailable" not in status_lower):
             adoptables.append(serialize_pet(pet))
-            if "dog" in species_lower or "canine" in species_lower:
+            if species == "Dog":
                 dogs_available += 1
-            elif "cat" in species_lower or "feline" in species_lower:
+            elif species == "Cat":
                 cats_available += 1
         elif status == MEDICAL_STATUS:
             medical_count += 1
