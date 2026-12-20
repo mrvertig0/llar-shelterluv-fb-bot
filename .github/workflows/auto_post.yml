@@ -41,7 +41,7 @@ jobs:
           git add state.json blog_posts.json
           if [ -n "$(git status --porcelain state.json blog_posts.json)" ]; then
             git commit -m "Update state.json and blog_posts.json"
-            git pull --rebase origin main
+            git pull --rebase --autostash origin main
             git push
           else
             echo "No changes to state.json or blog_posts.json"
