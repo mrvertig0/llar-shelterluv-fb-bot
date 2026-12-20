@@ -21,8 +21,37 @@ def get_adopt_url(species):
     return FALLBACK_ADOPT_URL
 
 
+def extract_photos(pet):
+    cover = (pet.get("CoverPhoto") or "").strip()
+    raw_photos = pet.get("Photos") or []
+    photos = []
+
+    if cover:
+        photos.append(cover)
+
+    for item in raw_photos:
+        url = ""
+        if isinstance(item, str):
+            url = item.strip()
+        elif isinstance(item, dict):
+            url = (
+                item.get("url")
+                or item.get("Url")
+                or item.get("URL")
+                or item.get("Photo")
+                or ""
+            ).strip()
+
+        if url and url not in photos:
+            photos.append(url)
+
+    return cover, photos
+
+
 def serialize_pet(pet, is_fospice=False):
-    species = (pet.get("Type") or "").strip()
+    species = (pet.get("Type") or pet.get("Species") or "").strip()
+    cover, photos = extract_photos(pet)
+
     return {
         "id": str(pet.get("ID", "")),
         "name": (pet.get("Name") or "Unknown").strip(),
@@ -32,7 +61,8 @@ def serialize_pet(pet, is_fospice=False):
         "sex": (pet.get("Sex") or "").strip(),
         "weight_lbs": str(pet.get("CurrentWeightPounds") or "").strip(),
         "status": (pet.get("Status") or "").strip(),
-        "photo": (pet.get("CoverPhoto") or "").strip(),
+        "photo": cover or (photos[0] if photos else ""),
+        "photos": photos,
         "bio": (pet.get("Description") or "").strip(),
         "cta_url": SPONSOR_URL if is_fospice else get_adopt_url(species),
     }
