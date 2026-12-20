@@ -4,6 +4,8 @@ from post_pets import get_all_animals, format_age, TARGET_STATUS
 
 # Exact Shelterluv status string for Sanctuary/Hospice pets
 FOSPICE_STATUSES = {"Hospice Foster (Fospice)"}
+ADOPTED_STATUSES = {"Healthy in Home", "Adopted"}
+STATS_YEAR = 2027
 
 # Species-specific adoption application URLs
 DOG_ADOPT_URL = "https://new.shelterluv.com/matchme/adopt/PINE/Dog"
