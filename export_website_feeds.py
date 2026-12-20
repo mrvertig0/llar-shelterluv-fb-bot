@@ -111,20 +111,21 @@ def main():
 
     for pet in animals:
         status = (pet.get("Status") or "").strip()
-        species = (pet.get("Species") or "").strip().lower()
+        status_lower = status.lower()
+        species_lower = (pet.get("Species") or "").strip().lower()
 
         if status not in OUTCOME_STATUSES:
             total_in_care += 1
 
-        if status == AVAILABLE_STATUS:
+        if status == AVAILABLE_STATUS or ("available in-foster" in status_lower and "unavailable" not in status_lower):
             adoptables.append(serialize_pet(pet))
-            if species == "dog":
+            if "dog" in species_lower or "canine" in species_lower:
                 dogs_available += 1
-            elif species == "cat":
+            elif "cat" in species_lower or "feline" in species_lower:
                 cats_available += 1
         elif status == MEDICAL_STATUS:
             medical_count += 1
-        elif status in FOSPICE_STATUSES or "hospice" in status.lower() or "sanctuary" in status.lower():
+        elif status in FOSPICE_STATUSES or "hospice" in status_lower or "sanctuary" in status_lower:
             fospice.append(serialize_pet(pet))
 
     write_json(
