@@ -1,6 +1,28 @@
 {
-  "updated_at": "2026-12-21T03:55:50.167367Z",
+  "updated_at": "2026-12-21T20:47:10.917319Z",
   "posts": [
+    {
+      "id": "adopted-297",
+      "category": "Happy Tails",
+      "title": "Happy Tails: Bingo Has Found a Forever Home!",
+      "date": "2026-12-21T20:47:08.903207Z",
+      "image": "https://new-s3.shelterluv.com/profile-pictures/9460987da7f3d0560fd5316c87926730/ccc103f903e83aced129182c4e11fc20.jpeg",
+      "summary": "Congratulations to Bingo and their new family in the Triangle Region of North Carolina.",
+      "body": "Bingo has officially been adopted and is settling into their forever home! Thank you to everyone who fostered, cared for, and cheered on Bingo along the way.",
+      "cta_label": "See More Adoptable Pets",
+      "cta_url": "https://www.longleafanimalrescue.org/adopt"
+    },
+    {
+      "id": "adopted-275",
+      "category": "Happy Tails",
+      "title": "Happy Tails: Touille Has Found a Forever Home!",
+      "date": "2026-12-21T20:47:08.903207Z",
+      "image": "https://new-s3.shelterluv.com/profile-pictures/000e81acefb6accf3bd8f157eb7d3fe2/70637fe55cb1d51726bb3076880afaca.jpeg",
+      "summary": "Congratulations to Touille and their new family in the Triangle Region of North Carolina.",
+      "body": "Touille has officially been adopted and is settling into their forever home! Thank you to everyone who fostered, cared for, and cheered on Touille along the way.",
+      "cta_label": "See More Adoptable Pets",
+      "cta_url": "https://www.longleafanimalrescue.org/adopt"
+    },
     {
       "id": "available-289",
       "category": "New Arrivals",
