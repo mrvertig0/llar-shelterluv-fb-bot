@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-21T00:22:11.398117Z",
-  "count": 8,
+  "updated_at": "2026-12-21T05:11:05.390291Z",
+  "count": 7,
   "pets": [
     {
       "id": "87",
@@ -93,22 +93,6 @@
       "photos": [
         "https://new-s3.shelterluv.com/profile-pictures/a8fb854a9f762c45b694046fa79cb144/24a9ea0df17b2c60cf4c8a8eb02d99c5.jpg",
         "https://new-s3.shelterluv.com/profile-pictures/d264ccc6e4f0d14194c043f351f84305/a57174155c6a12049b26aa39643cb543.jpg"
-      ],
-      "bio": "",
-      "cta_url": "https://new.shelterluv.com/matchme/adopt/PINE/Dog"
-    },
-    {
-      "id": "205",
-      "name": "Madelyn",
-      "species": "Dog",
-      "breed": "Terrier, Yorkshire, Yorkie",
-      "age": "12 years, 6 months",
-      "sex": "Female",
-      "weight_lbs": "",
-      "status": "Hospice Foster (Fospice)",
-      "photo": "https://new-s3.shelterluv.com/profile-pictures/346681e1c0f91f4ddb5006b926ea64bd/905560cce4f701cbfc87c299b7d3cd42.jpg",
-      "photos": [
-        "https://new-s3.shelterluv.com/profile-pictures/346681e1c0f91f4ddb5006b926ea64bd/905560cce4f701cbfc87c299b7d3cd42.jpg"
       ],
       "bio": "",
       "cta_url": "https://new.shelterluv.com/matchme/adopt/PINE/Dog"
