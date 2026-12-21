@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-21T07:11:11.301076Z",
-  "count": 46,
+  "updated_at": "2026-12-21T17:51:41.607595Z",
+  "count": 44,
   "pets": [
     {
       "id": "54",
@@ -612,23 +612,6 @@
       "cta_url": "https://new.shelterluv.com/matchme/adopt/PINE/Dog"
     },
     {
-      "id": "275",
-      "name": "Touille",
-      "species": "Dog",
-      "breed": "Chihuahua",
-      "age": "14 years, 1 month",
-      "sex": "Female",
-      "weight_lbs": "5",
-      "status": "Available In-Foster",
-      "photo": "https://new-s3.shelterluv.com/profile-pictures/000e81acefb6accf3bd8f157eb7d3fe2/70637fe55cb1d51726bb3076880afaca.jpeg",
-      "photos": [
-        "https://new-s3.shelterluv.com/profile-pictures/000e81acefb6accf3bd8f157eb7d3fe2/70637fe55cb1d51726bb3076880afaca.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/cdaf69156248683e07dfca50ba0c628d/19cd112fa364ad1ffb258e0bed22ae07.jpeg"
-      ],
-      "bio": "",
-      "cta_url": "https://new.shelterluv.com/matchme/adopt/PINE/Dog"
-    },
-    {
       "id": "278",
       "name": "Honey Bunny",
       "species": "Dog",
@@ -734,9 +717,13 @@
       "sex": "Male",
       "weight_lbs": "6",
       "status": "Available In-Foster",
-      "photo": "https://new-s3.shelterluv.com/profile-pictures/53b9df0170579a70d2f838df5701a513/1eedd65cd0c10ca1abac436afb848119.jpeg",
+      "photo": "https://new-s3.shelterluv.com/profile-pictures/b7cf6afeefda23715d9dcca412ed5d1c/2847c51bd614d2e5ffcefba7afa6485a.jpg",
       "photos": [
-        "https://new-s3.shelterluv.com/profile-pictures/53b9df0170579a70d2f838df5701a513/1eedd65cd0c10ca1abac436afb848119.jpeg"
+        "https://new-s3.shelterluv.com/profile-pictures/b7cf6afeefda23715d9dcca412ed5d1c/2847c51bd614d2e5ffcefba7afa6485a.jpg",
+        "https://new-s3.shelterluv.com/profile-pictures/af20aa4f2d12c6d61c95d5183046db39/dcf8f9569b06ed235acaa0d8865d0816.jpg",
+        "https://new-s3.shelterluv.com/profile-pictures/5aae5229fd04cca42d1d210fb03f8f59/94303f1215278c1da399c224cb3ad76e.jpg",
+        "https://new-s3.shelterluv.com/profile-pictures/857652c5ba72dc0954d4880823e2c8cc/1640cc1f7e8f1f2a9778e19072f5eff1.jpg",
+        "https://new-s3.shelterluv.com/profile-pictures/4ff9c3e86a751356ee5130f9dff2b8d9/2acca0e36dac8a959a551f67a796d886.jpg"
       ],
       "bio": "Meet Archie Archibald — but everyone just calls him Archie, and once you meet him, you’ll understand why the full name feels almost too formal for such a gentle soul.\nArchie is the sweetest boy with a quiet, loving heart. He’s paper-trained and happily goes outside, and he’s remarkably understanding: when you can’t be right by his side, he simply settles onto his bed without a fuss. He’s the kind of dog who doesn’t demand constant attention — he just appreciates knowing you’re nearby.\nHe’s steadily gaining weight and thrives on simple, comforting meals of ground chicken and dog food soaked in chicken broth (with a little probiotic boost). With only a couple of molars, he takes his time with his food and seems grateful for every bite.\nBest of all? Archie is a dream to care for. He lets you groom him, bathe him, and even trim his nails without a single complaint. No drama, no resistance — just calm acceptance and soft eyes that say “thank you.”\nArchie isn’t looking for perfection. He’s looking for a home where he can finally receive the steady love and gentle attention he’s been waiting for. He’s ready to give it right back tenfold.\nCould you be the person who gets to come home to Archie every day?",
       "cta_url": "https://new.shelterluv.com/matchme/adopt/PINE/Dog"
@@ -750,10 +737,16 @@
       "sex": "Male",
       "weight_lbs": "5",
       "status": "Available In-Foster",
-      "photo": "https://new-s3.shelterluv.com/profile-pictures/f24d75cd652c2dba0cac6184f7839814/546e26e57bbe74c1026999015ffd3eb0.jpeg",
+      "photo": "https://new-s3.shelterluv.com/profile-pictures/6c4ec58703ca1878383a6131183ed13d/bc52dd2685337bab1c875c9c40b95e33.jpg",
       "photos": [
+        "https://new-s3.shelterluv.com/profile-pictures/6c4ec58703ca1878383a6131183ed13d/bc52dd2685337bab1c875c9c40b95e33.jpg",
         "https://new-s3.shelterluv.com/profile-pictures/f24d75cd652c2dba0cac6184f7839814/546e26e57bbe74c1026999015ffd3eb0.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/77ee7374d5933d0d854e819013de775e/ce384700ceb0d863cb9f7709b63bee0a.jpeg"
+        "https://new-s3.shelterluv.com/profile-pictures/77ee7374d5933d0d854e819013de775e/ce384700ceb0d863cb9f7709b63bee0a.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/9392eae8ed88a2551573afdad126fda0/4ae79f43dab91158f9d7a9bb772bb1eb.jpg",
+        "https://new-s3.shelterluv.com/profile-pictures/44fdba01b63803ae407a5f1d7211bd6d/f158248edd75d267f24f48d848cc7d37.jpg",
+        "https://new-s3.shelterluv.com/profile-pictures/32e0e53db381b5dd1298a470239606d8/dfd1602f574ebe14d6c5a6c874ae7140.jpg",
+        "https://new-s3.shelterluv.com/profile-pictures/628abbd48b26b9ca037216ca585d5a25/ff0e6a8fbc1a92e17c1f5573f61fc427.jpg",
+        "https://new-s3.shelterluv.com/profile-pictures/719af31c86618d9a6cc98dc54116b53f/d52bfe05e5cd9f0630e9116520348b26.jpg"
       ],
       "bio": "Stevie Wonder is a gentle, affectionate soul who’s ready to fill a home with quiet companionship and pure heart.\nThis sweet boy lights up with attention and thrives on being close to his people. He’s happiest right beside his human—leaning in for pets, settling nearby, and simply sharing space. Stevie has learned the rhythm of home life: he knows his bed is for nighttime rest and is potty trained (he also calmly accepts a belly band when needed). He’s a good eater who thoroughly enjoys his kibble soaked in chicken broth—an easy preference that suits him perfectly, since he has only his back molars left. He also takes baths and grooming in stride with no fuss.\nStevie has limited vision, yet he navigates his world with confidence and gets around without a problem. Sudden sounds or movements can still startle him and bring out a brief moment of feistiness—but once he realizes he’s safe with his person, that softness returns quickly. He gets along well with other dogs and cats and would do best in a calm, predictable home where his people understand his need for a little extra patience and consistent cues.\nIf you’re looking for a loyal shadow who will stick close, offer quiet love, and reward gentle care with deep devotion, Stevie Wonder is waiting for his forever person. He doesn’t need a big life—just a steady one filled with kindness, connection, and a warm bowl of broth-soaked kibble.",
       "cta_url": "https://new.shelterluv.com/matchme/adopt/PINE/Dog"
@@ -792,25 +785,6 @@
         "https://new-s3.shelterluv.com/profile-pictures/f8fa0c11468792ccf314015bf814026b/33c64637767ae927cc4178c8f82a9df1.jpeg"
       ],
       "bio": "My name is Rocky and I’m a very sweet little puppy! I am missing my ear - but it just makes me extra cute! I love all people, dogs and kids! I’m learning crate training and house training and doing well!",
-      "cta_url": "https://new.shelterluv.com/matchme/adopt/PINE/Dog"
-    },
-    {
-      "id": "297",
-      "name": "Bingo",
-      "species": "Dog",
-      "breed": "Chihuahua/Terrier",
-      "age": "2 months",
-      "sex": "Male",
-      "weight_lbs": "4",
-      "status": "Available In-Foster",
-      "photo": "https://new-s3.shelterluv.com/profile-pictures/9460987da7f3d0560fd5316c87926730/ccc103f903e83aced129182c4e11fc20.jpeg",
-      "photos": [
-        "https://new-s3.shelterluv.com/profile-pictures/9460987da7f3d0560fd5316c87926730/ccc103f903e83aced129182c4e11fc20.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/f58969083e153f557c509e169158b436/088ea49fe6fb6d41a33919973a788bc4.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/ba29ddc53d384d3c8f3ff1cdf5bd4541/add1690a361ff7b618c72b442b447564.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/59a8d5db95abc7ef24ffc9b45f846d71/7d016656da9c68b5cc23dbc5c5ac1e42.jpeg"
-      ],
-      "bio": "",
       "cta_url": "https://new.shelterluv.com/matchme/adopt/PINE/Dog"
     },
     {
