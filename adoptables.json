@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-22T15:49:25.295180Z",
-  "count": 45,
+  "updated_at": "2026-12-22T21:25:21.009992Z",
+  "count": 42,
   "pets": [
     {
       "id": "54",
@@ -248,7 +248,7 @@
         "https://new-s3.shelterluv.com/profile-pictures/1c8feb5b1c36356dbd6aef87e73a5b8b/df5edcef2fecbc4bd066fc84af67090a.jpeg",
         "https://new-s3.shelterluv.com/profile-pictures/3e8e65a128a2c7443b5d60eb17994945/eddf60caa304bd7eeb1c6f09d33ce55b.jpeg"
       ],
-      "bio": "",
+      "bio": "Mickey is a very happy small (8.5 lb) but mighty mini poodle.  He claims to be around 6 but has the energy of a 2 year old!  He would do very well with a young pup or one that still loves to play! He is very social and loves both people and other dogs. He loves attending festivals, going on walks,  and he recently completed his first 5k.  He’s neutered, up to date on all his shots, and has attended daycare and boarding where he received positive reviews!  If Mickey were a person he’d be a group fitness, Zumba instructor.  He’s not  a barker and makes a wonderful office dog. He mostly sleeps when he isn’t on a walk or playing.  Mickey is tan and recently grew in some white “socks” and has a turbo tail that wags pretty much constantly.  He loves greeting people when they get home!",
       "cta_url": "https://new.shelterluv.com/matchme/adopt/PINE/Dog"
     },
     {
@@ -567,74 +567,11 @@
       "cta_url": "https://new.shelterluv.com/matchme/adopt/PINE/Cat"
     },
     {
-      "id": "267",
-      "name": "Chloe",
-      "species": "Dog",
-      "breed": "Poodle, Toy",
-      "age": "1 year, 7 months",
-      "sex": "Female",
-      "weight_lbs": "5",
-      "status": "Available In-Foster",
-      "photo": "https://new-s3.shelterluv.com/profile-pictures/f0cb78f0522bb16de87b2e963384523b/8bf2c88208678af71700a1dd3dc0deac.jpeg",
-      "photos": [
-        "https://new-s3.shelterluv.com/profile-pictures/f0cb78f0522bb16de87b2e963384523b/8bf2c88208678af71700a1dd3dc0deac.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/3542cd1507f1c1cf5e21de16a685539b/1135b06f438f2506d1aae03ca2f598df.jpg",
-        "https://new-s3.shelterluv.com/profile-pictures/4bdcb35483c3d460ec876f3eeefb5a3e/9eb3434d4307e59818a16d7950aed28a.jpg",
-        "https://new-s3.shelterluv.com/profile-pictures/5bd4105b31e0bb95ac81f76285a29084/d22487d97e3b62775ee4f3dc7ad85d43.jpg",
-        "https://new-s3.shelterluv.com/profile-pictures/90fce084fe088fe3c75fc8fb4bd2ef80/b5b17015a5e42be446cea49358583aa5.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/7e47dbda92c76b4a062546b626105d5a/505665537bcfad3429b4039c84e6f7a9.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/9291b608b2292bb088448485aaa98c61/171e553529a3c859af784aab9b2d701b.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/fc44122b3292ab0f5f97d6a90285f41b/2c45917b3d35c74301f8d11ca5f9cf3a.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/1119be21fa08cfe9b37df383c7ebf995/7ef7333332063cb220d0b662e14788c0.jpeg"
-      ],
-      "bio": "# 🐾 Meet Gigi & Chloe! 🐾\n**Double the Poodles, Double the Love! ❤️**\n\nSome things are just better together, and Gigi and Chloe are proof! These adorable 1.5-year-old twin poodles are a bonded pair who are looking for a forever home where they can stay side by side. They MUST be adopted together!\n\nWhile they may look alike, these two girls have their own unique personalities.\n\n💕 **Chloe** is the social butterfly of the duo! She loves everyone she meets and is always happy to make a new friend.\n\n💕 **Gigi** is as sweet as pie! She's a little shy and takes some time to warm up, but once she feels comfortable, her gentle, loving personality shines through.\n\nTogether, they are the perfect combination of playful and cuddly! They love to play, have fun, and then curl up for some quality snuggle time.\n\nThe girls are wonderful with:\n- 🧒 Children\n- 🐶 Other dogs\n- 🐱 Cats\n\nTheir ideal home would be one where someone is home for most of the day. These girls absolutely adore their people and thrive on companionship. They aren't looking for a home where they'll be alone for long stretches of time.\n\nGigi and Chloe have so much love to give, and we're hoping to find someone who has room in their heart for TWO!\n\n**Two little shadows, four paws each, and a lifetime of love waiting to happen. Could you be their happily ever after?** 🏡❤️\n\n🐾 **Gigi & Chloe are a bonded pair and must be adopted together!**",
-      "cta_url": "https://new.shelterluv.com/matchme/adopt/PINE/Dog"
-    },
-    {
-      "id": "268",
-      "name": "Gigi",
-      "species": "Dog",
-      "breed": "Poodle, Toy",
-      "age": "1 year, 7 months",
-      "sex": "Female",
-      "weight_lbs": "8",
-      "status": "Available In-Foster",
-      "photo": "https://new-s3.shelterluv.com/profile-pictures/4084633c3fce7f31123fedf3d5e58835/321f490e067a3f60b5a95bb97fb00369.jpg",
-      "photos": [
-        "https://new-s3.shelterluv.com/profile-pictures/4084633c3fce7f31123fedf3d5e58835/321f490e067a3f60b5a95bb97fb00369.jpg",
-        "https://new-s3.shelterluv.com/profile-pictures/aa6cfd359ba58db169395612aeeac616/d385f9e9953864faa89827b9835f7750.jpg",
-        "https://new-s3.shelterluv.com/profile-pictures/4206612e98c0dddaabc943082e1e5ee2/ccf467e2fd4f79c26902ade66c48e995.jpg",
-        "https://new-s3.shelterluv.com/profile-pictures/4559ccfc9218f9908cceac7b4efbbd2e/2248f445f189c18ceff96871907d8a72.jpg",
-        "https://new-s3.shelterluv.com/profile-pictures/cbf623b4d7821c91a1e931112b418202/5e530db4374a19fb75426016c49ae92a.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/1edd61d65ed7fb96384913c3bad81df3/59c7c71a613d0dbba45d8d14263dadf1.jpeg"
-      ],
-      "bio": "# 🐾 Meet Gigi & Chloe! 🐾\n**Double the Poodles, Double the Love! ❤️**\n\nSome things are just better together, and Gigi and Chloe are proof! These adorable 1.5-year-old twin poodles are a bonded pair who are looking for a forever home where they can stay side by side. They MUST be adopted together!\n\nWhile they may look alike, these two girls have their own unique personalities.\n\n💕 **Chloe** is the social butterfly of the duo! She loves everyone she meets and is always happy to make a new friend.\n\n💕 **Gigi** is as sweet as pie! She's a little shy and takes some time to warm up, but once she feels comfortable, her gentle, loving personality shines through.\n\nTogether, they are the perfect combination of playful and cuddly! They love to play, have fun, and then curl up for some quality snuggle time.\n\nThe girls are wonderful with:\n- 🧒 Children\n- 🐶 Other dogs\n- 🐱 Cats\n\nTheir ideal home would be one where someone is home for most of the day. These girls absolutely adore their people and thrive on companionship. They aren't looking for a home where they'll be alone for long stretches of time.\n\nGigi and Chloe have so much love to give, and we're hoping to find someone who has room in their heart for TWO!\n\n**Two little shadows, four paws each, and a lifetime of love waiting to happen. Could you be their happily ever after?** 🏡❤️\n\n🐾 **Gigi & Chloe are a bonded pair and must be adopted together!**",
-      "cta_url": "https://new.shelterluv.com/matchme/adopt/PINE/Dog"
-    },
-    {
-      "id": "276",
-      "name": "Ladybug",
-      "species": "Dog",
-      "breed": "Terrier, Boston",
-      "age": "4 months",
-      "sex": "Female",
-      "weight_lbs": "5",
-      "status": "Available In-Foster",
-      "photo": "https://new-s3.shelterluv.com/profile-pictures/30b16101d563244546416ff6d4b981cf/b40040f56fadedd35e12d84592231f93.jpeg",
-      "photos": [
-        "https://new-s3.shelterluv.com/profile-pictures/30b16101d563244546416ff6d4b981cf/b40040f56fadedd35e12d84592231f93.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/7fe540a48a154d205d8590f5eb58b9c7/b0ab0a01dd5cfddb0732c9a0195d89b4.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/cb1393645c4333a81856353c108120a2/5e0ab208454508cd58cdf02bc4f2182b.jpeg"
-      ],
-      "bio": "",
-      "cta_url": "https://new.shelterluv.com/matchme/adopt/PINE/Dog"
-    },
-    {
       "id": "278",
       "name": "Honey Bunny",
       "species": "Dog",
       "breed": "Terrier, Yorkshire, Yorkie",
-      "age": "7 years",
+      "age": "7 years, 1 month",
       "sex": "Female",
       "weight_lbs": "20",
       "status": "Available In-Foster",
