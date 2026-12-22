@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-21T17:51:41.607595Z",
-  "count": 44,
+  "updated_at": "2026-12-22T00:26:24.336131Z",
+  "count": 45,
   "pets": [
     {
       "id": "54",
@@ -609,6 +609,24 @@
         "https://new-s3.shelterluv.com/profile-pictures/1edd61d65ed7fb96384913c3bad81df3/59c7c71a613d0dbba45d8d14263dadf1.jpeg"
       ],
       "bio": "# 🐾 Meet Gigi & Chloe! 🐾\n**Double the Poodles, Double the Love! ❤️**\n\nSome things are just better together, and Gigi and Chloe are proof! These adorable 1.5-year-old twin poodles are a bonded pair who are looking for a forever home where they can stay side by side. They MUST be adopted together!\n\nWhile they may look alike, these two girls have their own unique personalities.\n\n💕 **Chloe** is the social butterfly of the duo! She loves everyone she meets and is always happy to make a new friend.\n\n💕 **Gigi** is as sweet as pie! She's a little shy and takes some time to warm up, but once she feels comfortable, her gentle, loving personality shines through.\n\nTogether, they are the perfect combination of playful and cuddly! They love to play, have fun, and then curl up for some quality snuggle time.\n\nThe girls are wonderful with:\n- 🧒 Children\n- 🐶 Other dogs\n- 🐱 Cats\n\nTheir ideal home would be one where someone is home for most of the day. These girls absolutely adore their people and thrive on companionship. They aren't looking for a home where they'll be alone for long stretches of time.\n\nGigi and Chloe have so much love to give, and we're hoping to find someone who has room in their heart for TWO!\n\n**Two little shadows, four paws each, and a lifetime of love waiting to happen. Could you be their happily ever after?** 🏡❤️\n\n🐾 **Gigi & Chloe are a bonded pair and must be adopted together!**",
+      "cta_url": "https://new.shelterluv.com/matchme/adopt/PINE/Dog"
+    },
+    {
+      "id": "276",
+      "name": "Ladybug",
+      "species": "Dog",
+      "breed": "Terrier, Boston",
+      "age": "3 months",
+      "sex": "Female",
+      "weight_lbs": "5",
+      "status": "Available In-Foster",
+      "photo": "https://new-s3.shelterluv.com/profile-pictures/30b16101d563244546416ff6d4b981cf/b40040f56fadedd35e12d84592231f93.jpeg",
+      "photos": [
+        "https://new-s3.shelterluv.com/profile-pictures/30b16101d563244546416ff6d4b981cf/b40040f56fadedd35e12d84592231f93.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/7fe540a48a154d205d8590f5eb58b9c7/b0ab0a01dd5cfddb0732c9a0195d89b4.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/cb1393645c4333a81856353c108120a2/5e0ab208454508cd58cdf02bc4f2182b.jpeg"
+      ],
+      "bio": "",
       "cta_url": "https://new.shelterluv.com/matchme/adopt/PINE/Dog"
     },
     {
