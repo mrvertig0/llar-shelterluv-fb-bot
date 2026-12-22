@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T00:26:24.336131Z",
+  "updated_at": "2026-12-22T07:29:53.663456Z",
   "count": 45,
   "pets": [
     {
@@ -616,7 +616,7 @@
       "name": "Ladybug",
       "species": "Dog",
       "breed": "Terrier, Boston",
-      "age": "3 months",
+      "age": "4 months",
       "sex": "Female",
       "weight_lbs": "5",
       "status": "Available In-Foster",
@@ -656,7 +656,7 @@
       "name": "Tinsel",
       "species": "Dog",
       "breed": "Terrier, Yorkshire, Yorkie",
-      "age": "6 years",
+      "age": "6 years, 1 month",
       "sex": "Male",
       "weight_lbs": "5",
       "status": "Available In-Foster",
@@ -869,11 +869,15 @@
       "sex": "Male",
       "weight_lbs": "10",
       "status": "Available In-Foster",
-      "photo": "https://new-s3.shelterluv.com/profile-pictures/32182c174f25e265a52bedf8e155eca6/90279979b9b87d01bea1f64889872e9f.jpeg",
+      "photo": "https://new-s3.shelterluv.com/profile-pictures/f1348da149a115a04374f3c778d85470/0ec2b9885ff34a23cbe79f8ca7136601.jpeg",
       "photos": [
-        "https://new-s3.shelterluv.com/profile-pictures/32182c174f25e265a52bedf8e155eca6/90279979b9b87d01bea1f64889872e9f.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/f1348da149a115a04374f3c778d85470/0ec2b9885ff34a23cbe79f8ca7136601.jpeg",
         "https://new-s3.shelterluv.com/profile-pictures/4622f1657600e22ddf83adcaa5421040/9b20865a97dce60a8dba2717685b9092.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/cd805b9133f6c97191c9588ac76dbacc/bebfda3fbd769cd945c62843607b2916.jpeg"
+        "https://new-s3.shelterluv.com/profile-pictures/cd805b9133f6c97191c9588ac76dbacc/bebfda3fbd769cd945c62843607b2916.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/32182c174f25e265a52bedf8e155eca6/90279979b9b87d01bea1f64889872e9f.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/9a352291d44a7e8efbcc5ba31c695a6b/b0f6410a07c95781d26d99363032314b.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/e752adaeb5f0ddc5183efdaf85b32768/db58fcc07cb261d48ce40f6cacab49db.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/926f58f1038bac65f3d66ce60bc7d867/69e38733fd552a40f6f4f8deedef3405.jpeg"
       ],
       "bio": "Turkey is a sweet, FLUFFY, 1 year old pomchi! He loves to play, likes other dogs and people. He is shy at first but warms up VERY QUICK and is a total love bug. He has a little wiggle butt that shows how happy he is. He really does not understand a leash and has a very hard time on one, so will need leash training and a fenced yard for now.",
       "cta_url": "https://new.shelterluv.com/matchme/adopt/PINE/Dog"
