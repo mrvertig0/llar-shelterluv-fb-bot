@@ -1,6 +1,28 @@
 {
-  "updated_at": "2026-12-22T02:33:02.542403Z",
+  "updated_at": "2026-12-22T22:43:47.793754Z",
   "posts": [
+    {
+      "id": "adopted-268",
+      "category": "Happy Tails",
+      "title": "Happy Tails: Gigi Has Found a Forever Home!",
+      "date": "2026-12-22T22:43:44.929958Z",
+      "image": "https://new-s3.shelterluv.com/profile-pictures/4084633c3fce7f31123fedf3d5e58835/321f490e067a3f60b5a95bb97fb00369.jpg",
+      "summary": "Congratulations to Gigi and their new family in the Triangle Region of North Carolina.",
+      "body": "Gigi has officially been adopted and is settling into their forever home! Thank you to everyone who fostered, cared for, and cheered on Gigi along the way.",
+      "cta_label": "See More Adoptable Pets",
+      "cta_url": "https://www.longleafanimalrescue.org/adopt"
+    },
+    {
+      "id": "adopted-267",
+      "category": "Happy Tails",
+      "title": "Happy Tails: Chloe Has Found a Forever Home!",
+      "date": "2026-12-22T22:43:44.929958Z",
+      "image": "https://new-s3.shelterluv.com/profile-pictures/f0cb78f0522bb16de87b2e963384523b/8bf2c88208678af71700a1dd3dc0deac.jpeg",
+      "summary": "Congratulations to Chloe and their new family in the Triangle Region of North Carolina.",
+      "body": "Chloe has officially been adopted and is settling into their forever home! Thank you to everyone who fostered, cared for, and cheered on Chloe along the way.",
+      "cta_label": "See More Adoptable Pets",
+      "cta_url": "https://www.longleafanimalrescue.org/adopt"
+    },
     {
       "id": "available-276",
       "category": "New Arrivals",
