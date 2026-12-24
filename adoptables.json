@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T03:12:22.205288Z",
+  "updated_at": "2026-12-24T11:24:11.738189Z",
   "count": 42,
   "pets": [
     {
@@ -404,7 +404,7 @@
       "name": "Cricket",
       "species": "Dog",
       "breed": "Chihuahua, Short Coat/Dachshund",
-      "age": "6 months",
+      "age": "7 months",
       "sex": "Female",
       "weight_lbs": "7",
       "status": "Available In-Foster",
