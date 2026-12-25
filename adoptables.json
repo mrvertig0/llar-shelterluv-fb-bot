@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T23:26:38.225260Z",
+  "updated_at": "2026-12-25T05:49:42.619237Z",
   "count": 42,
   "pets": [
     {
@@ -441,7 +441,7 @@
       "name": "Meep",
       "species": "Cat",
       "breed": "Domestic Shorthair",
-      "age": "3 months",
+      "age": "4 months",
       "sex": "Male",
       "weight_lbs": "5.3",
       "status": "Available In-Foster",
