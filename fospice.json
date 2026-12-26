@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T18:00:37.743722Z",
+  "updated_at": "2026-12-26T21:42:27.346538Z",
   "count": 7,
   "pets": [
     {
@@ -118,7 +118,7 @@
       "name": "Manny",
       "species": "Dog",
       "breed": "Chihuahua",
-      "age": "18 years",
+      "age": "18 years, 1 month",
       "sex": "Male",
       "weight_lbs": "5",
       "status": "Hospice Foster (Fospice)",
