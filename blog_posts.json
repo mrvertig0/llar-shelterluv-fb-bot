@@ -1,6 +1,17 @@
 {
-  "updated_at": "2026-12-22T22:43:47.793754Z",
+  "updated_at": "2026-12-26T21:23:10.277467Z",
   "posts": [
+    {
+      "id": "adopted-301",
+      "category": "Happy Tails",
+      "title": "Happy Tails: Mo Has Found a Forever Home!",
+      "date": "2026-12-26T21:23:10.152200Z",
+      "image": "https://new-s3.shelterluv.com/profile-pictures/f1348da149a115a04374f3c778d85470/0ec2b9885ff34a23cbe79f8ca7136601.jpeg",
+      "summary": "Congratulations to Mo and their new family in the Triangle Region of North Carolina.",
+      "body": "Mo has officially been adopted and is settling into their forever home! Thank you to everyone who fostered, cared for, and cheered on Mo along the way.",
+      "cta_label": "See More Adoptable Pets",
+      "cta_url": "https://www.longleafanimalrescue.org/adopt"
+    },
     {
       "id": "adopted-268",
       "category": "Happy Tails",
