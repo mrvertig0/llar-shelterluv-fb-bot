@@ -1,6 +1,17 @@
 {
-  "updated_at": "2026-12-26T21:23:10.277467Z",
+  "updated_at": "2026-12-28T18:32:27.718925Z",
   "posts": [
+    {
+      "id": "adopted-295",
+      "category": "Happy Tails",
+      "title": "Happy Tails: Davinci Has Found a Forever Home!",
+      "date": "2026-12-28T18:32:27.541513Z",
+      "image": "https://new-s3.shelterluv.com/profile-pictures/2cf8cbfcf394e2d79b2b35cb1a284404/ece76c73c2bbf7812626ee1589f20a37.jpeg",
+      "summary": "Congratulations to Davinci and their new family in the Triangle Region of North Carolina.",
+      "body": "Davinci has officially been adopted and is settling into their forever home! Thank you to everyone who fostered, cared for, and cheered on Davinci along the way.",
+      "cta_label": "See More Adoptable Pets",
+      "cta_url": "https://www.longleafanimalrescue.org/adopt"
+    },
     {
       "id": "adopted-301",
       "category": "Happy Tails",
