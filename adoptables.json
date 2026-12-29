@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T02:20:47.766668Z",
+  "updated_at": "2026-12-29T10:48:21.782441Z",
   "count": 40,
   "pets": [
     {
@@ -473,7 +473,7 @@
       "name": "Beanie",
       "species": "Dog",
       "breed": "Chihuahua",
-      "age": "2 years, 1 month",
+      "age": "2 years, 2 months",
       "sex": "Male",
       "weight_lbs": "9",
       "status": "Available In-Foster",
@@ -709,7 +709,7 @@
       "name": "Rocky",
       "species": "Dog",
       "breed": "Terrier, American Pit Bull",
-      "age": "1 month",
+      "age": "2 months",
       "sex": "Male",
       "weight_lbs": "4",
       "status": "Available In-Foster",
