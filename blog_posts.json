@@ -1,6 +1,39 @@
 {
-  "updated_at": "2026-12-28T18:32:27.718925Z",
+  "updated_at": "2026-12-30T00:05:42.260834Z",
   "posts": [
+    {
+      "id": "adopted-298",
+      "category": "Happy Tails",
+      "title": "Happy Tails: Bella Has Found a Forever Home!",
+      "date": "2026-12-30T00:05:41.405439Z",
+      "image": "https://new-s3.shelterluv.com/profile-pictures/fc09263244cb959c161233ef8721b46a/7990fc8925ec9187b28db827e072b836.jpeg",
+      "summary": "Congratulations to Bella and their new family in the Triangle Region of North Carolina.",
+      "body": "Bella has officially been adopted and is settling into their forever home! Thank you to everyone who fostered, cared for, and cheered on Bella along the way.",
+      "cta_label": "See More Adoptable Pets",
+      "cta_url": "https://www.longleafanimalrescue.org/adopt"
+    },
+    {
+      "id": "adopted-279",
+      "category": "Happy Tails",
+      "title": "Happy Tails: Tinsel Has Found a Forever Home!",
+      "date": "2026-12-30T00:05:41.405439Z",
+      "image": "https://new-s3.shelterluv.com/profile-pictures/140ebb01ded5ea0c06a392af94f4fa72/6e020faa1408533d01460fdf3b6e06ec.jpeg",
+      "summary": "Congratulations to Tinsel and their new family in the Triangle Region of North Carolina.",
+      "body": "Tinsel has officially been adopted and is settling into their forever home! Thank you to everyone who fostered, cared for, and cheered on Tinsel along the way.",
+      "cta_label": "See More Adoptable Pets",
+      "cta_url": "https://www.longleafanimalrescue.org/adopt"
+    },
+    {
+      "id": "adopted-276",
+      "category": "Happy Tails",
+      "title": "Happy Tails: Ladybug Has Found a Forever Home!",
+      "date": "2026-12-30T00:05:41.405439Z",
+      "image": "https://new-s3.shelterluv.com/profile-pictures/30b16101d563244546416ff6d4b981cf/b40040f56fadedd35e12d84592231f93.jpeg",
+      "summary": "Congratulations to Ladybug and their new family in the Triangle Region of North Carolina.",
+      "body": "Ladybug has officially been adopted and is settling into their forever home! Thank you to everyone who fostered, cared for, and cheered on Ladybug along the way.",
+      "cta_label": "See More Adoptable Pets",
+      "cta_url": "https://www.longleafanimalrescue.org/adopt"
+    },
     {
       "id": "adopted-295",
       "category": "Happy Tails",
