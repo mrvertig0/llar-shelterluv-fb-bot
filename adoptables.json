@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T02:34:12.437461Z",
+  "updated_at": "2026-12-31T10:39:23.346590Z",
   "count": 37,
   "pets": [
     {
@@ -124,7 +124,7 @@
       "name": "Scout",
       "species": "Cat",
       "breed": "American Shorthair",
-      "age": "8 months",
+      "age": "9 months",
       "sex": "Female",
       "weight_lbs": "",
       "status": "Available In-Foster",
@@ -144,7 +144,7 @@
       "name": "Ranger",
       "species": "Cat",
       "breed": "American Shorthair",
-      "age": "8 months",
+      "age": "9 months",
       "sex": "Male",
       "weight_lbs": "",
       "status": "Available In-Foster",
