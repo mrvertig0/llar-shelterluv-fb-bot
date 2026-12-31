@@ -1,6 +1,17 @@
 {
-  "updated_at": "2026-12-30T00:05:42.260834Z",
+  "updated_at": "2026-12-31T02:08:31.857088Z",
   "posts": [
+    {
+      "id": "adopted-266",
+      "category": "Happy Tails",
+      "title": "Happy Tails: Rose Has Found a Forever Home!",
+      "date": "2026-12-31T02:08:31.791622Z",
+      "image": "https://new-s3.shelterluv.com/profile-pictures/83dd8653db8c4288d1720868472a12b8/8e7da5119944c3c235e98784e44576b5.jpg",
+      "summary": "Congratulations to Rose and their new family in the Triangle Region of North Carolina.",
+      "body": "Rose has officially been adopted and is settling into their forever home! Thank you to everyone who fostered, cared for, and cheered on Rose along the way.",
+      "cta_label": "See More Adoptable Pets",
+      "cta_url": "https://www.longleafanimalrescue.org/adopt"
+    },
     {
       "id": "adopted-298",
       "category": "Happy Tails",
