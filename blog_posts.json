@@ -1,6 +1,39 @@
 {
-  "updated_at": "2026-12-31T18:23:48.448487Z",
+  "updated_at": "2026-12-31T23:58:44.757258Z",
   "posts": [
+    {
+      "id": "available-304",
+      "category": "New Arrivals",
+      "title": "Meet Lint Ball: Now Available for Adoption!",
+      "date": "2026-12-31T23:58:39.214366Z",
+      "image": "https://new-s3.shelterluv.com/profile-pictures/19d875c9ff21345033bc98d1e9a2c39e/4c5a6ce42fc44178c132cd0bcb404532.jpeg",
+      "summary": "Breed: Poodle, Miniature | Age: 3 years, 6 months | Sex: Male | Weight: 4 lbs",
+      "body": "Breed: Poodle, Miniature | Age: 3 years, 6 months | Sex: Male | Weight: 4 lbs\n\nLint Ball is a 3 year old, 4 lb chi poo mix. He is VERY shy at first, and needs slow introductions and time to warm up to new people and animals. Once he knows your safe, he will not leave your side. He is terrified of a leash and will need a fenced yard that is safe with no escape routes. He is dog friendly, but because of his shyness would do best in a home with no small children. He is somewhat potty trained but needs patience as he continues to learn.",
+      "cta_label": "Meet Lint Ball",
+      "cta_url": "https://www.longleafanimalrescue.org/adopt#304"
+    },
+    {
+      "id": "adopted-300",
+      "category": "Happy Tails",
+      "title": "Happy Tails: Pachy Has Found a Forever Home!",
+      "date": "2026-12-31T23:58:39.214366Z",
+      "image": "https://new-s3.shelterluv.com/profile-pictures/de8333ae03bb863456c20f809891fc67/55b4464743ce41b3dff2c16cbb963b0b.jpg",
+      "summary": "Congratulations to Pachy and their new family in the Triangle Region of North Carolina.",
+      "body": "Pachy has officially been adopted and is settling into their forever home! Thank you to everyone who fostered, cared for, and cheered on Pachy along the way.",
+      "cta_label": "See More Adoptable Pets",
+      "cta_url": "https://www.longleafanimalrescue.org/adopt"
+    },
+    {
+      "id": "adopted-299",
+      "category": "Happy Tails",
+      "title": "Happy Tails: Pichy  Has Found a Forever Home!",
+      "date": "2026-12-31T23:58:39.214366Z",
+      "image": "https://new-s3.shelterluv.com/profile-pictures/7256358418a45e69010f0b20343ac236/b38637ff39ca67ad27feb61a9319a862.jpg",
+      "summary": "Congratulations to Pichy  and their new family in the Triangle Region of North Carolina.",
+      "body": "Pichy  has officially been adopted and is settling into their forever home! Thank you to everyone who fostered, cared for, and cheered on Pichy  along the way.",
+      "cta_label": "See More Adoptable Pets",
+      "cta_url": "https://www.longleafanimalrescue.org/adopt"
+    },
     {
       "id": "adopted-187",
       "category": "Happy Tails",
