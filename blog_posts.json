@@ -1,6 +1,17 @@
 {
-  "updated_at": "2026-12-31T02:08:31.857088Z",
+  "updated_at": "2026-12-31T18:23:48.448487Z",
   "posts": [
+    {
+      "id": "adopted-187",
+      "category": "Happy Tails",
+      "title": "Happy Tails: Coco Has Found a Forever Home!",
+      "date": "2026-12-31T18:23:48.312806Z",
+      "image": "https://new-s3.shelterluv.com/profile-pictures/64ec26ba4670db2b82e4473af8fc98e5/473b1bc9e5fbcb0cd41cad87c17d58b2.jpg",
+      "summary": "Congratulations to Coco and their new family in the Triangle Region of North Carolina.",
+      "body": "Coco has officially been adopted and is settling into their forever home! Thank you to everyone who fostered, cared for, and cheered on Coco along the way.",
+      "cta_label": "See More Adoptable Pets",
+      "cta_url": "https://www.longleafanimalrescue.org/adopt"
+    },
     {
       "id": "adopted-266",
       "category": "Happy Tails",
