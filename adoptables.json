@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-31T18:38:55.178884Z",
-  "count": 36,
+  "updated_at": "2027-01-01T00:23:16.158793Z",
+  "count": 35,
   "pets": [
     {
       "id": "54",
@@ -662,41 +662,24 @@
       "cta_url": "https://new.shelterluv.com/matchme/adopt/PINE/Dog"
     },
     {
-      "id": "299",
-      "name": "Pichy",
+      "id": "304",
+      "name": "Lint Ball",
       "species": "Dog",
-      "breed": "Havanese",
-      "age": "4 years",
+      "breed": "Poodle, Miniature",
+      "age": "3 years, 6 months",
       "sex": "Male",
-      "weight_lbs": "12.8",
+      "weight_lbs": "4",
       "status": "Available In-Foster",
-      "photo": "https://new-s3.shelterluv.com/profile-pictures/7256358418a45e69010f0b20343ac236/b38637ff39ca67ad27feb61a9319a862.jpg",
+      "photo": "https://new-s3.shelterluv.com/profile-pictures/19d875c9ff21345033bc98d1e9a2c39e/4c5a6ce42fc44178c132cd0bcb404532.jpeg",
       "photos": [
-        "https://new-s3.shelterluv.com/profile-pictures/7256358418a45e69010f0b20343ac236/b38637ff39ca67ad27feb61a9319a862.jpg",
-        "https://new-s3.shelterluv.com/profile-pictures/5cab38fdce60d50c67ef29a2034b59fc/71a30fafb0845e1cdc1626e98421facf.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/366fac9f3763255e7b772ab3c69c56e5/7253283050fa608af7c7608e64874592.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/ca9d9d0f72c5c08ff6131d345056e540/37ad8a7e09522286ecf2cd3110fb4984.jpg"
+        "https://new-s3.shelterluv.com/profile-pictures/19d875c9ff21345033bc98d1e9a2c39e/4c5a6ce42fc44178c132cd0bcb404532.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/efea4ffbf7e3a0708ca90c9984d2dcdb/07ebdb0993a1926386abc924630d8d9d.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/98ecf59e5433c315167d2dd4239b9def/39c0df4b7099e566053a2288833044a0.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/05971bb95542c8dcd4341ba1e28564df/0592d3d7555635626ca5f7786367b4e2.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/9a4c4652ddd8610e6319b6c855e33b6d/584f667af31704c7574a4c252b6b7528.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/3ac072e4ada76bae4ea2489cec74dfce/5f0a0e1367ea5eecc92586129c55683c.jpeg"
       ],
-      "bio": "Pichy and Pachy are bonded 4 year old Havenese brothers. They are both under 10 pounds and very sweet. Their owner died and they are looking for a new forever home! They are a little shy but warm up quick and are sweet.",
-      "cta_url": "https://new.shelterluv.com/matchme/adopt/PINE/Dog"
-    },
-    {
-      "id": "300",
-      "name": "Pachy",
-      "species": "Dog",
-      "breed": "Havanese",
-      "age": "4 years",
-      "sex": "Male",
-      "weight_lbs": "8.3",
-      "status": "Available In-Foster",
-      "photo": "https://new-s3.shelterluv.com/profile-pictures/de8333ae03bb863456c20f809891fc67/55b4464743ce41b3dff2c16cbb963b0b.jpg",
-      "photos": [
-        "https://new-s3.shelterluv.com/profile-pictures/de8333ae03bb863456c20f809891fc67/55b4464743ce41b3dff2c16cbb963b0b.jpg",
-        "https://new-s3.shelterluv.com/profile-pictures/4323d7e467c09af69b230cd6ada6d57d/0493f621d0a94050482d4c0b0ee03725.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/ebc6710efcb5d7e4d72a15f17969dc55/82959093dc5107908e197b8ce30e9f6d.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/89e693abddbfab10431f404fe4691f07/bce49836f72c1ad9c1717c73f4a952c7.jpg"
-      ],
-      "bio": "Pichy and Pachy are bonded 4 year old Havenese brothers. They are both under 10 pounds and very sweet. Their owner died and they are looking for a new forever home! They are a little shy but warm up quick and are sweet.",
+      "bio": "Lint Ball is a 3 year old, 4 lb chi poo mix. He is VERY shy at first, and needs slow introductions and time to warm up to new people and animals. Once he knows your safe, he will not leave your side. He is terrified of a leash and will need a fenced yard that is safe with no escape routes. He is dog friendly, but because of his shyness would do best in a home with no small children. He is somewhat potty trained but needs patience as he continues to learn.",
       "cta_url": "https://new.shelterluv.com/matchme/adopt/PINE/Dog"
     }
   ]
