@@ -1,6 +1,17 @@
 {
-  "updated_at": "2026-12-31T23:58:44.757258Z",
+  "updated_at": "2027-01-01T20:42:52.432550Z",
   "posts": [
+    {
+      "id": "recap-2026-12",
+      "category": "Monthly Recaps",
+      "title": "December 2026 Rescue Recap",
+      "date": "2027-01-01T20:42:52.432350Z",
+      "image": "",
+      "summary": "26 adoptions completed in December 2026, with 41 animals currently in care.",
+      "body": "Here is a look back at our rescue impact for December 2026 across the Triangle Region of North Carolina:\n\n• Adoptions Completed in December 2026: 26\n• Dogs Currently Available: 17\n• Cats Currently Available: 17\n• Sanctuary & Hospice Pets in Care: 7\n• Total Animals Currently in Care: 41\n\nThank you to our fosters, adopters, donors, and volunteers for making every single one of these lives possible.",
+      "cta_label": "Support Our Mission",
+      "cta_url": "https://new.shelterluv.com/campaigns/PINE/hospice-and-sanctuary-fund"
+    },
     {
       "id": "available-304",
       "category": "New Arrivals",
