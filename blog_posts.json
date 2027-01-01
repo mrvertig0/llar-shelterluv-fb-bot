@@ -1,6 +1,17 @@
 {
-  "updated_at": "2027-01-01T20:42:52.432550Z",
+  "updated_at": "2027-01-01T21:56:56.159536Z",
   "posts": [
+    {
+      "id": "adopted-285",
+      "category": "Happy Tails",
+      "title": "Happy Tails: Pumpkin Has Found a Forever Home!",
+      "date": "2027-01-01T21:56:55.963650Z",
+      "image": "https://new-s3.shelterluv.com/profile-pictures/7ee33795d93ba223aba67ddf9d4193ef/926608f8d4b7ae2b5d80fdd56f4f29f9.jpeg",
+      "summary": "Congratulations to Pumpkin and their new family in the Triangle Region of North Carolina.",
+      "body": "Pumpkin has officially been adopted and is settling into their forever home! Thank you to everyone who fostered, cared for, and cheered on Pumpkin along the way.",
+      "cta_label": "See More Adoptable Pets",
+      "cta_url": "https://www.longleafanimalrescue.org/adopt"
+    },
     {
       "id": "recap-2026-12",
       "category": "Monthly Recaps",
