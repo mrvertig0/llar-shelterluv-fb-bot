@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T03:23:13.643742Z",
+  "updated_at": "2027-01-02T11:22:37.701183Z",
   "count": 34,
   "pets": [
     {
@@ -327,7 +327,7 @@
       "name": "Freddy",
       "species": "Cat",
       "breed": "Domestic Shorthair",
-      "age": "6 months",
+      "age": "7 months",
       "sex": "Male",
       "weight_lbs": "7.5",
       "status": "Available In-Foster",
